@@ -151,7 +151,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
     <div class="photo-slot"><span>Couple Photo 03<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
   </div>
 </section>
-<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><button class="music-toggle" id="musicToggle" type="button" aria-label="Turn wedding music off">♫ Music Off</button><div id="youtubeMusicPlayer" style="display:flex;justify-content:center;margin:18px auto 8px;max-width:100%"></div><div class="form-note" data-my="စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပါမည်။ အသံဖွင့်/ပိတ်ရန် ဘယ်ဘက်အောက်ထောင့်ရှိ Music ခလုတ်ကို နှိပ်ပါ။" data-en="Music starts when you open the invitation. Use the Music button at the bottom-left to turn it on or off.">စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပါမည်။ အသံဖွင့်/ပိတ်ရန် ဘယ်ဘက်အောက်ထောင့်ရှိ Music ခလုတ်ကို နှိပ်ပါ။</div></div>
+<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><button class="music-toggle" id="musicToggle" type="button" aria-label="Turn wedding music off">♫ Music Off</button><div class="form-note" data-my="စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပြီး အလိုအလျောက် Loop ပြန်ဖွင့်နေပါမည်။ Music ခလုတ်ဖြင့် ဖွင့်/ပိတ်နိုင်ပါသည်။" data-en="Music starts when you open the invitation and loops continuously. Use the Music button to turn it on or off.">စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပါမည်။ အသံဖွင့်/ပိတ်ရန် ဘယ်ဘက်အောက်ထောင့်ရှိ Music ခလုတ်ကို နှိပ်ပါ။</div></div>
 <section class="extra-section" id="timeline">
   <div class="orn">✧</div><h2 class="section-title" data-my="မင်္ဂလာအခမ်းအနား အစီအစဉ်" data-en="WEDDING TIMELINE">မင်္ဂလာအခမ်းအနား အစီအစဉ်</h2>
   <div class="timeline">
@@ -175,20 +175,17 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
   var gate = document.getElementById("inviteGate");
   var envelope = document.getElementById("envelope");
   var musicToggle=document.getElementById("musicToggle");
-  var musicPlayer=document.getElementById("youtubeMusicPlayer");
-  var youtubeVideoId="sBiSqt8k3U4";
+  var weddingAudio=new Audio("wedding-music1.mp3");
+  weddingAudio.loop=true;
+  weddingAudio.preload="auto";
   function startWeddingMusic(){
-    if(musicPlayer.querySelector("iframe")) return;
-    var frame=document.createElement("iframe");
-    frame.width="280"; frame.height="158";
-    frame.src="https://www.youtube-nocookie.com/embed/"+youtubeVideoId+"?autoplay=1&loop=1&playlist="+youtubeVideoId+"&controls=1&playsinline=1&rel=0";
-    frame.title="Wedding background music";
-    frame.allow="autoplay; encrypted-media; picture-in-picture";
-    frame.referrerPolicy="strict-origin-when-cross-origin";
-    frame.setAttribute("allowfullscreen","");
-    frame.style.border="0"; frame.style.maxWidth="100%";
-    musicPlayer.appendChild(frame);
-    musicToggle.textContent="♫ Music Off";
+    weddingAudio.play().then(function(){
+      musicToggle.textContent="♫ Music Off";
+      musicToggle.setAttribute("aria-label","Turn wedding music off");
+    }).catch(function(){
+      musicToggle.textContent="♫ Play Music";
+      musicToggle.setAttribute("aria-label","Play wedding music");
+    });
   }
   document.getElementById("openInvitation").addEventListener("click",function(){
     envelope.classList.add("open");
@@ -223,13 +220,12 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
     var blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Khant-Enn-Gyin-Wedding.ics";a.click();URL.revokeObjectURL(url);
   });
   musicToggle.addEventListener("click",function(){
-    if(musicPlayer.querySelector("iframe")){
-      musicPlayer.innerHTML="";
+    if(!weddingAudio.paused){
+      weddingAudio.pause();
       musicToggle.textContent="♫ Music On";
       musicToggle.setAttribute("aria-label","Turn wedding music on");
     }else{
       startWeddingMusic();
-      musicToggle.setAttribute("aria-label","Turn wedding music off");
     }
   });
   var petals=document.getElementById("petalsLayer");
