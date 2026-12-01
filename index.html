@@ -151,7 +151,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
     <div class="photo-slot"><span>Couple Photo 03<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
   </div>
 </section>
-<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><button class="music-toggle" id="musicToggle" type="button">♫ Music On</button><audio id="weddingMusic" loop preload="none" src="wedding-music.mp3"></audio><div class="form-note" data-my="နောက်ခံတေးဂီတဖိုင် ထည့်သွင်းပြီးနောက် ဖွင့်နိုင်ပါမည်။" data-en="Music will be available once the audio file is added.">နောက်ခံတေးဂီတဖိုင် ထည့်သွင်းပြီးနောက် ဖွင့်နိုင်ပါမည်။</div></div>
+<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><button class="music-toggle" id="musicToggle" type="button" aria-label="Turn wedding music off">♫ Music Off</button><div id="youtubeMusicPlayer" style="display:flex;justify-content:center;margin:18px auto 8px;max-width:100%"></div><div class="form-note" data-my="စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပါမည်။ အသံဖွင့်/ပိတ်ရန် ဘယ်ဘက်အောက်ထောင့်ရှိ Music ခလုတ်ကို နှိပ်ပါ။" data-en="Music starts when you open the invitation. Use the Music button at the bottom-left to turn it on or off.">စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပါမည်။ အသံဖွင့်/ပိတ်ရန် ဘယ်ဘက်အောက်ထောင့်ရှိ Music ခလုတ်ကို နှိပ်ပါ။</div></div>
 <section class="extra-section" id="timeline">
   <div class="orn">✧</div><h2 class="section-title" data-my="မင်္ဂလာအခမ်းအနား အစီအစဉ်" data-en="WEDDING TIMELINE">မင်္ဂလာအခမ်းအနား အစီအစဉ်</h2>
   <div class="timeline">
@@ -174,8 +174,25 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
   var weddingDate = new Date("2027-03-02T08:00:00+06:30").getTime();
   var gate = document.getElementById("inviteGate");
   var envelope = document.getElementById("envelope");
+  var musicToggle=document.getElementById("musicToggle");
+  var musicPlayer=document.getElementById("youtubeMusicPlayer");
+  var youtubeVideoId="sBiSqt8k3U4";
+  function startWeddingMusic(){
+    if(musicPlayer.querySelector("iframe")) return;
+    var frame=document.createElement("iframe");
+    frame.width="280"; frame.height="158";
+    frame.src="https://www.youtube-nocookie.com/embed/"+youtubeVideoId+"?autoplay=1&loop=1&playlist="+youtubeVideoId+"&controls=1&playsinline=1&rel=0";
+    frame.title="Wedding background music";
+    frame.allow="autoplay; encrypted-media; picture-in-picture";
+    frame.referrerPolicy="strict-origin-when-cross-origin";
+    frame.setAttribute("allowfullscreen","");
+    frame.style.border="0"; frame.style.maxWidth="100%";
+    musicPlayer.appendChild(frame);
+    musicToggle.textContent="♫ Music Off";
+  }
   document.getElementById("openInvitation").addEventListener("click",function(){
     envelope.classList.add("open");
+    startWeddingMusic();
     window.setTimeout(function(){
       gate.classList.add("is-open");
       document.body.classList.remove("gate-active");
@@ -205,10 +222,15 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
     var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Khant and Enn Gyin//Wedding//EN","BEGIN:VEVENT","UID:khant-enngyin-wedding-20270302@example.com","DTSTAMP:20261201T000000Z","DTSTART:20270302T013000Z","SUMMARY:Khant & Enn Gyin Wedding","LOCATION:ဟုတ်ဝမ်ခမ်းမ","END:VEVENT","END:VCALENDAR"].join(String.fromCharCode(13,10));
     var blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Khant-Enn-Gyin-Wedding.ics";a.click();URL.revokeObjectURL(url);
   });
-  var music=document.getElementById("weddingMusic"),musicToggle=document.getElementById("musicToggle");
   musicToggle.addEventListener("click",function(){
-    if(music.paused){music.play().then(function(){musicToggle.textContent="♫ Music Off";}).catch(function(){musicToggle.textContent="♫ Add music file";});}
-    else{music.pause();musicToggle.textContent="♫ Music On";}
+    if(musicPlayer.querySelector("iframe")){
+      musicPlayer.innerHTML="";
+      musicToggle.textContent="♫ Music On";
+      musicToggle.setAttribute("aria-label","Turn wedding music on");
+    }else{
+      startWeddingMusic();
+      musicToggle.setAttribute("aria-label","Turn wedding music off");
+    }
   });
   var petals=document.getElementById("petalsLayer");
   if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
