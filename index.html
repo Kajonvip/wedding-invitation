@@ -38,28 +38,6 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 .open-btn{border:1px solid #b79561;background:linear-gradient(135deg,#b89560,#947044);color:#fffdf7;padding:13px 34px;letter-spacing:.2em;font:12px "Playfair Display",serif;cursor:pointer;border-radius:3px;box-shadow:0 8px 18px #806b4930;transition:transform .2s,box-shadow .2s}.open-btn:active{transform:translateY(1px);box-shadow:0 3px 8px #806b4925}body.gate-active{overflow:hidden}body.gate-active .page,body.gate-active .lang{visibility:hidden}.page,.lang{transition:visibility .1s}
 @media(max-width:560px){.page{padding:10px}.hero{min-height:84vh;padding:55px 16px}.hero:before,.hero:after{font-size:42px}.cards{grid-template-columns:1fr}.quote{margin:0 -10px}section{padding:46px 5px}}
 
-/* Myanmar traditional-inspired frame and ornaments */
-:root{--cream:#f7f0e4;--paper:#fffaf0;--gold:#a98245;--gold2:#c9ad78;--ink:#49372f;--muted:#806f60;--line:#dfcfb2;--maroon:#75453f}
-body{background:radial-gradient(ellipse at top,#fffaf1 0%,#f5eddf 62%,#eee1cb 100%)}
-.page{position:relative;max-width:940px;padding:22px 48px}
-.page:before,.page:after{content:"❧\\A❖\\A❀\\A❖\\A❧\\A❖\\A❀\\A❖\\A❧";white-space:pre;position:absolute;top:20px;bottom:20px;width:29px;display:flex;align-items:center;justify-content:space-around;flex-direction:column;color:#ad8952;font:19px/1.7 Georgia,serif;opacity:.82;pointer-events:none;border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2);background:linear-gradient(90deg,#eadcc3aa,transparent 75%)}
-.page:before{left:8px;border-left:1px solid var(--gold2)}
-.page:after{right:8px;transform:scaleX(-1);border-left:1px solid var(--gold2)}
-.hero{border:3px double var(--gold2);outline:1px solid #fff;outline-offset:-10px;box-shadow:inset 0 0 0 13px #c9ad7814,inset 0 0 35px #a9824510}
-.hero:before,.hero:after{color:var(--gold);font-size:54px;text-shadow:0 1px #fff}
-.kicker,.date,.timeline-item b{color:var(--maroon)}
-.section-title{color:#67483c;text-shadow:0 1px #fff}
-.orn{color:var(--gold);text-shadow:0 1px #fff}
-.card,.unit{border:1px solid var(--gold2);box-shadow:inset 0 0 0 3px #c9ad7812}
-.quote{background:linear-gradient(135deg,#eee1cc,#f7efdf 50%,#e8d8bd);border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2)}
-.quote p{color:#754b40}
-.btn,.open-btn{background:linear-gradient(135deg,#9b7542,#79523b);border-color:#b89560}
-.btn.outline{background:transparent;color:#80583e;border-color:var(--gold)}
-section{position:relative}
-section:after{content:"❧  ✧  ❧";display:block;margin:30px auto 0;color:#b99a68;font:18px Georgia,serif;letter-spacing:.35em;opacity:.7}
-footer{border-top:3px double var(--gold2)}
-@media(max-width:560px){.page{padding:12px 34px}.page:before,.page:after{width:20px;font-size:14px;left:4px}.page:after{left:auto;right:4px}.hero{padding-left:12px;padding-right:12px}}
-
 /* Wedding extras */
 .extra-section{padding:52px 12px;text-align:center}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:720px;margin:25px auto}
