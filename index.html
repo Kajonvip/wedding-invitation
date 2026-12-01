@@ -50,7 +50,6 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 .timeline-item:before{content:"";position:absolute;left:-28px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #eadfc9}
 .timeline-item b{font:18px "Playfair Display",serif;color:var(--gold)}
 .timeline-item p{margin:3px 0;color:var(--muted);font-size:14px}
-.music-toggle{position:fixed;left:14px;bottom:14px;z-index:8;border-radius:30px;box-shadow:0 4px 15px #725a3828;background:#a88758}
 .petals-layer{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:7}
 .petal{position:absolute;top:-35px;color:#c8a66f;opacity:.72;font-size:15px;animation:petalFall linear forwards;filter:drop-shadow(0 1px 2px #9b794522)}
 @keyframes petalFall{0%{transform:translate3d(0,-30px,0) rotate(0deg);opacity:0}10%{opacity:.7}100%{transform:translate3d(var(--drift),110vh,0) rotate(540deg);opacity:0}}
@@ -151,7 +150,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
     <div class="photo-slot"><span>Couple Photo 03<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
   </div>
 </section>
-<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><button class="music-toggle" id="musicToggle" type="button" aria-label="Turn wedding music off">♫ Music Off</button><div class="form-note" data-my="စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပြီး အလိုအလျောက် Loop ပြန်ဖွင့်နေပါမည်။ Music ခလုတ်ဖြင့် ဖွင့်/ပိတ်နိုင်ပါသည်။" data-en="Music starts when you open the invitation and loops continuously. Use the Music button to turn it on or off.">စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပါမည်။ အသံဖွင့်/ပိတ်ရန် ဘယ်ဘက်အောက်ထောင့်ရှိ Music ခလုတ်ကို နှိပ်ပါ။</div></div>
+<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><div class="form-note" data-my="OPEN HERE ကို နှိပ်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပြီး အလိုအလျောက် Loop ပြန်ဖွင့်နေပါမည်။" data-en="Music starts when you tap OPEN HERE and loops continuously.">စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပါမည်။ အသံဖွင့်/ပိတ်ရန် ဘယ်ဘက်အောက်ထောင့်ရှိ Music ခလုတ်ကို နှိပ်ပါ။</div></div>
 <section class="extra-section" id="timeline">
   <div class="orn">✧</div><h2 class="section-title" data-my="မင်္ဂလာအခမ်းအနား အစီအစဉ်" data-en="WEDDING TIMELINE">မင်္ဂလာအခမ်းအနား အစီအစဉ်</h2>
   <div class="timeline">
@@ -174,17 +173,12 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
   var weddingDate = new Date("2027-03-02T08:00:00+06:30").getTime();
   var gate = document.getElementById("inviteGate");
   var envelope = document.getElementById("envelope");
-  var musicToggle=document.getElementById("musicToggle");
   var weddingAudio=new Audio("wedding-music1.mp3");
   weddingAudio.loop=true;
   weddingAudio.preload="auto";
   function startWeddingMusic(){
-    weddingAudio.play().then(function(){
-      musicToggle.textContent="♫ Music Off";
-      musicToggle.setAttribute("aria-label","Turn wedding music off");
-    }).catch(function(){
-      musicToggle.textContent="♫ Play Music";
-      musicToggle.setAttribute("aria-label","Play wedding music");
+    weddingAudio.play().catch(function(){
+      // Playback may be blocked by the browser; OPEN HERE is the user gesture.
     });
   }
   document.getElementById("openInvitation").addEventListener("click",function(){
@@ -218,15 +212,6 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
   document.getElementById("calendarBtn").addEventListener("click",function(){
     var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Khant and Enn Gyin//Wedding//EN","BEGIN:VEVENT","UID:khant-enngyin-wedding-20270302@example.com","DTSTAMP:20261201T000000Z","DTSTART:20270302T013000Z","SUMMARY:Khant & Enn Gyin Wedding","LOCATION:ဟုတ်ဝမ်ခမ်းမ","END:VEVENT","END:VCALENDAR"].join(String.fromCharCode(13,10));
     var blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Khant-Enn-Gyin-Wedding.ics";a.click();URL.revokeObjectURL(url);
-  });
-  musicToggle.addEventListener("click",function(){
-    if(!weddingAudio.paused){
-      weddingAudio.pause();
-      musicToggle.textContent="♫ Music On";
-      musicToggle.setAttribute("aria-label","Turn wedding music on");
-    }else{
-      startWeddingMusic();
-    }
   });
   var petals=document.getElementById("petalsLayer");
   if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
