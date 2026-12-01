@@ -37,6 +37,34 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 .scroll-wrap.open .scroll-tassel{height:22px;opacity:0}
 .open-btn{border:1px solid #b79561;background:linear-gradient(135deg,#b89560,#947044);color:#fffdf7;padding:13px 34px;letter-spacing:.2em;font:12px "Playfair Display",serif;cursor:pointer;border-radius:3px;box-shadow:0 8px 18px #806b4930;transition:transform .2s,box-shadow .2s}.open-btn:active{transform:translateY(1px);box-shadow:0 3px 8px #806b4925}body.gate-active{overflow:hidden}body.gate-active .page,body.gate-active .lang{visibility:hidden}.page,.lang{transition:visibility .1s}
 @media(max-width:560px){.page{padding:10px}.hero{min-height:84vh;padding:55px 16px}.hero:before,.hero:after{font-size:42px}.cards{grid-template-columns:1fr}.quote{margin:0 -10px}section{padding:46px 5px}}
+
+/* Wedding extras */
+.extra-section{padding:52px 12px;text-align:center}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:720px;margin:25px auto}
+.photo-slot{min-height:190px;border:1px solid var(--gold2);background:linear-gradient(145deg,#fffdf8,#eee2ce);display:grid;place-items:center;padding:12px;position:relative;overflow:hidden}
+.photo-slot:before{content:"❦";font:38px Georgia,serif;color:#c8ad7d;opacity:.8}
+.photo-slot span{font-size:12px;color:var(--muted)}
+.form-card{max-width:560px;margin:24px auto;background:var(--paper);border:1px solid var(--line);padding:22px;text-align:left}
+.form-card label{display:block;font-size:13px;color:var(--muted);margin:12px 0 5px}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:11px;border:1px solid var(--line);background:#fffefa;color:var(--ink);font:14px inherit;border-radius:2px}
+.form-card textarea{min-height:85px;resize:vertical}
+.form-card button,.calendar-btn,.music-toggle{border:1px solid var(--gold);background:var(--gold);color:white;padding:10px 18px;cursor:pointer;font:13px inherit;border-radius:2px;margin-top:14px}
+.form-note{font-size:12px;color:var(--muted);line-height:1.7;margin-top:12px}
+.timeline{max-width:540px;margin:24px auto;text-align:left;border-left:1px solid var(--gold2);padding-left:22px}
+.timeline-item{position:relative;padding:0 0 22px}
+.timeline-item:before{content:"";position:absolute;left:-28px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #eadfc9}
+.timeline-item b{font:18px "Playfair Display",serif;color:var(--gold)}
+.timeline-item p{margin:3px 0;color:var(--muted);font-size:14px}
+.guest-messages{max-width:560px;margin:18px auto;text-align:left}
+.guest-message{background:var(--paper);border:1px solid var(--line);padding:12px 15px;margin:9px 0;font-size:14px}
+.guest-message strong{color:var(--gold)}
+.music-toggle{position:fixed;left:14px;bottom:14px;z-index:8;border-radius:30px;box-shadow:0 4px 15px #725a3828;background:#a88758}
+.petals-layer{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:7}
+.petal{position:absolute;top:-35px;color:#c8a66f;opacity:.72;font-size:15px;animation:petalFall linear forwards;filter:drop-shadow(0 1px 2px #9b794522)}
+@keyframes petalFall{0%{transform:translate3d(0,-30px,0) rotate(0deg);opacity:0}10%{opacity:.7}100%{transform:translate3d(var(--drift),110vh,0) rotate(540deg);opacity:0}}
+@media(max-width:560px){.gallery-grid{grid-template-columns:1fr 1fr}.photo-slot{min-height:145px}.form-card{padding:16px}}
+@media(prefers-reduced-motion:reduce){.petal{display:none!important}*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 <body class="gate-active">
@@ -91,6 +119,52 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 </div>
 <a class="btn outline" href="https://www.google.com/maps/search/?api=1&amp;query=ဟုတ်ဝမ်ခမ်းမ" target="_blank" rel="noopener" data-my="Google Maps တွင်ရှာရန်" data-en="FIND ON GOOGLE MAPS">Google Maps တွင်ရှာရန်</a>
 </section>
+
+<section class="extra-section" id="gallery">
+  <div class="orn">✧</div><h2 class="section-title" data-my="တို့နှစ်ဦး၏ အမှတ်တရများ" data-en="OUR MOMENTS">တို့နှစ်ဦး၏ အမှတ်တရများ</h2>
+  <p class="sub" data-my="အတူဖြတ်သန်းခဲ့သော အမှတ်တရလေးများ" data-en="A few memories from our journey together">အတူဖြတ်သန်းခဲ့သော အမှတ်တရလေးများ</p>
+  <div class="gallery-grid">
+    <div class="photo-slot"><span>Couple Photo 01<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
+    <div class="photo-slot"><span>Couple Photo 02<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
+    <div class="photo-slot"><span>Couple Photo 03<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
+  </div>
+</section>
+<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><button class="music-toggle" id="musicToggle" type="button">♫ Music On</button><audio id="weddingMusic" loop preload="none" src="wedding-music.mp3"></audio><div class="form-note" data-my="နောက်ခံတေးဂီတဖိုင် ထည့်သွင်းပြီးနောက် ဖွင့်နိုင်ပါမည်။" data-en="Music will be available once the audio file is added.">နောက်ခံတေးဂီတဖိုင် ထည့်သွင်းပြီးနောက် ဖွင့်နိုင်ပါမည်။</div></div>
+<section class="extra-section" id="timeline">
+  <div class="orn">✧</div><h2 class="section-title" data-my="မင်္ဂလာအခမ်းအနား အစီအစဉ်" data-en="WEDDING TIMELINE">မင်္ဂလာအခမ်းအနား အစီအစဉ်</h2>
+  <div class="timeline">
+    <div class="timeline-item"><b>8:00 AM</b><p data-my="မင်္ဂလာအခမ်းအနား စတင်ချိန်" data-en="Wedding celebration begins">မင်္ဂလာအခမ်းအနား စတင်ချိန်</p></div>
+    <div class="timeline-item"><b>More moments to come</b><p data-my="ကျန်အစီအစဉ်များကို မကြာမီ ထပ်မံဖော်ပြပေးပါမည်။" data-en="Further event details will be shared soon.">ကျန်အစီအစဉ်များကို မကြာမီ ထပ်မံဖော်ပြပေးပါမည်။</p></div>
+  </div>
+</section>
+<section class="extra-section" id="rsvp">
+  <div class="orn">♡</div><h2 class="section-title" data-my="တက်ရောက်နိုင်မှု အကြောင်းပြန်ရန်" data-en="KINDLY RSVP">တက်ရောက်နိုင်မှု အကြောင်းပြန်ရန်</h2>
+  <p class="sub" data-my="မင်္ဂလာပွဲသို့ ကြွရောက်နိုင်မည်ကို အသိပေးခဲ့ပါရန်" data-en="Please let us know if you can join us">မင်္ဂလာပွဲသို့ ကြွရောက်နိုင်မည်ကို အသိပေးခဲ့ပါရန်</p>
+  <form class="form-card" id="rsvpForm">
+    <label for="rsvpName" data-my="ဧည့်သည်အမည်" data-en="Your name">ဧည့်သည်အမည်</label><input id="rsvpName" required maxlength="80" placeholder="အမည်">
+    <label for="rsvpStatus" data-my="တက်ရောက်နိုင်မှု" data-en="Attendance">တက်ရောက်နိုင်မှု</label><select id="rsvpStatus"><option value="တက်ရောက်ပါမည်">တက်ရောက်ပါမည် / Joyfully accepts</option><option value="မတက်ရောက်နိုင်ပါ">မတက်ရောက်နိုင်ပါ / Regretfully declines</option></select>
+    <label for="rsvpGuests" data-my="လူဦးရေ" data-en="Number of guests">လူဦးရေ</label><select id="rsvpGuests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+    <button type="submit" data-my="အကြောင်းပြန်မည်" data-en="SEND RSVP">အကြောင်းပြန်မည်</button>
+    <p class="form-note" id="rsvpNote">မှတ်ချက် — ယခုအဆင့်တွင် အကြောင်းပြန်ချက်ကို အသုံးပြုနေသော Browser ထဲ၌သာ သိမ်းဆည်းထားပါသည်။ အားလုံးစုစည်းကြည့်နိုင်ရန် Online database ချိတ်ဆက်ရန် လိုအပ်ပါသည်။</p>
+  </form>
+</section>
+<section class="extra-section" id="guestbook">
+  <div class="orn">❦</div><h2 class="section-title" data-my="ဆုမွန်ကောင်းများ ရေးသားခဲ့ပါ" data-en="LEAVE YOUR WISHES">ဆုမွန်ကောင်းများ ရေးသားခဲ့ပါ</h2>
+  <form class="form-card" id="wishForm">
+    <label for="wishName">အမည် / Name</label><input id="wishName" required maxlength="80" placeholder="သင့်အမည်">
+    <label for="wishText">ဆုမွန်ကောင်း / Your wishes</label><textarea id="wishText" required maxlength="500" placeholder="ဆုမွန်ကောင်းလေး ရေးပေးခဲ့ပါ..."></textarea>
+    <button type="submit">ဆုမွန်ကောင်း ပေးပို့မည်</button>
+    <p class="form-note">ဤဆုမွန်ကောင်းများသည် လက်ရှိ Browser ထဲ၌သာ သိမ်းဆည်းထားပါသည်။ ဧည့်သည်အားလုံး၏ စာများကို အတူတကွမြင်နိုင်ရန် Online database ချိတ်ဆက်ရန် လိုအပ်ပါသည်။</p>
+  </form>
+  <div class="guest-messages" id="guestMessages"></div>
+</section>
+<section class="extra-section">
+  <div class="orn">✧</div><h2 class="section-title" data-my="မင်္ဂလာနေ့ကို ပြက္ခဒိန်တွင် သိမ်းဆည်းရန်" data-en="SAVE THE DATE">မင်္ဂလာနေ့ကို ပြက္ခဒိန်တွင် သိမ်းဆည်းရန်</h2>
+  <p class="sub">2 March 2027 · 8:00 AM · ဟုတ်ဝမ်ခမ်းမ</p>
+  <button class="calendar-btn" id="calendarBtn" type="button">＋ Add to Calendar</button>
+</section>
+<div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
+
 <footer><div class="orn">♡</div><div data-my="ချစ်ခြင်းမေတ္တာများစွာဖြင့်" data-en="WITH LOVE">ချစ်ခြင်းမေတ္တာများစွာဖြင့်</div><strong>ခန့်ထက်အောင် &amp; အင်ကြင်းမေသူ</strong><div>© 2027</div></footer>
 </main>
 <script>
@@ -125,6 +199,53 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
   }
   updateCountdown();
   window.setInterval(updateCountdown,1000);
+
+  // Browser-local RSVP and guestbook demo. Shared online storage requires a backend.
+  var rsvpForm=document.getElementById("rsvpForm");
+  rsvpForm.addEventListener("submit",function(e){
+    e.preventDefault();
+    var entries=JSON.parse(localStorage.getItem("wedding-rsvp-local")||"[]");
+    entries.push({name:document.getElementById("rsvpName").value.trim(),status:document.getElementById("rsvpStatus").value,guests:document.getElementById("rsvpGuests").value,created:new Date().toISOString()});
+    localStorage.setItem("wedding-rsvp-local",JSON.stringify(entries));
+    document.getElementById("rsvpNote").textContent="ကျေးဇူးတင်ပါတယ်။ သင့်အကြောင်းပြန်ချက်ကို ဤ Browser ထဲတွင် သိမ်းဆည်းပြီးပါပြီ။";
+    rsvpForm.reset();
+  });
+  var wishForm=document.getElementById("wishForm"), messages=document.getElementById("guestMessages");
+  function renderWishes(){
+    var items=JSON.parse(localStorage.getItem("wedding-wishes-local")||"[]");
+    messages.innerHTML="";
+    items.slice().reverse().forEach(function(item){
+      var card=document.createElement("div");card.className="guest-message";
+      var name=document.createElement("strong");name.textContent=item.name;
+      var msg=document.createElement("div");msg.textContent=item.message;
+      card.appendChild(name);card.appendChild(msg);messages.appendChild(card);
+    });
+  }
+  wishForm.addEventListener("submit",function(e){
+    e.preventDefault();
+    var items=JSON.parse(localStorage.getItem("wedding-wishes-local")||"[]");
+    items.push({name:document.getElementById("wishName").value.trim(),message:document.getElementById("wishText").value.trim()});
+    localStorage.setItem("wedding-wishes-local",JSON.stringify(items));wishForm.reset();renderWishes();
+  });
+  renderWishes();
+  document.getElementById("calendarBtn").addEventListener("click",function(){
+    var ics="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Khant and Enn Gyin//Wedding//EN\r\nBEGIN:VEVENT\r\nUID:khant-enngyin-wedding-20270302@example.com\r\nDTSTAMP:20261201T000000Z\r\nDTSTART:20270302T013000Z\r\nDTEND:20270302T033000Z\r\nSUMMARY:Khant & Enn Gyin Wedding\r\nLOCATION:ဟုတ်ဝမ်ခမ်းမ\r\nEND:VEVENT\r\nEND:VCALENDAR";
+    var blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Khant-Enn-Gyin-Wedding.ics";a.click();URL.revokeObjectURL(url);
+  });
+  var music=document.getElementById("weddingMusic"),musicToggle=document.getElementById("musicToggle");
+  musicToggle.addEventListener("click",function(){
+    if(music.paused){music.play().then(function(){musicToggle.textContent="♫ Music Off";}).catch(function(){musicToggle.textContent="♫ Add music file";});}
+    else{music.pause();musicToggle.textContent="♫ Music On";}
+  });
+  var petals=document.getElementById("petalsLayer");
+  if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    window.setInterval(function(){
+      var p=document.createElement("span");p.className="petal";p.textContent=Math.random()>.5?"✿":"❀";
+      p.style.left=Math.random()*100+"%";p.style.setProperty("--drift",(Math.random()*160-80)+"px");p.style.animationDuration=(8+Math.random()*7)+"s";p.style.fontSize=(10+Math.random()*10)+"px";
+      petals.appendChild(p);window.setTimeout(function(){p.remove();},16000);
+    },1300);
+  }
+
   var english = false;
   document.getElementById("languageToggle").addEventListener("click",function(){
     english = !english;
