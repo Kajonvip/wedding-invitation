@@ -57,21 +57,51 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 @media(max-width:560px){.gallery-grid{grid-template-columns:1fr 1fr}.photo-slot{min-height:145px}.photo-slot{min-height:145px}}
 @media(prefers-reduced-motion:reduce){.petal{display:none!important}*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+
+/* Sealed wedding envelope intro */
+.envelope-wrap{position:relative;width:min(86vw,360px);height:238px;margin:0 auto 24px;perspective:1100px;filter:drop-shadow(0 18px 18px #725a3830);isolation:isolate}
+.envelope-back{position:absolute;inset:18px 0 0;background:linear-gradient(145deg,#f3e5c9,#fffaf0 48%,#e8d5b2);border:1px solid #c6a875;border-radius:5px;z-index:1}
+.envelope-letter{position:absolute;z-index:2;left:9%;right:9%;top:22px;height:180px;background:linear-gradient(110deg,#fffdf7,#f8eedc);border:1px solid #dfcda9;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#9d7947;gap:5px;transition:transform .9s ease .15s}
+.letter-flower{font:24px Georgia,serif}.letter-title{font:23px "Playfair Display",serif}.letter-small{font:9px "Playfair Display",serif;letter-spacing:.22em}.letter-date{font:11px "Playfair Display",serif;letter-spacing:.14em;margin-top:5px}
+.envelope-front{position:absolute;inset:18px 0 0;z-index:3;background:linear-gradient(145deg,#f4e8d0,#e7d4b1);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:4px}
+.envelope-front:before,.envelope-front:after{content:"";position:absolute;inset:0;pointer-events:none}
+.envelope-front:before{background:linear-gradient(35deg,#e4cfaa 0%,#f8eedc 48%,transparent 49%);clip-path:polygon(0 100%,0 0,50% 58%)}
+.envelope-front:after{background:linear-gradient(-35deg,#e4cfaa 0%,#f8eedc 48%,transparent 49%);clip-path:polygon(100% 100%,100% 0,50% 58%)}
+.envelope-names{position:absolute;z-index:2;bottom:28px;left:0;right:0;text-align:center;color:#927044;font-size:13px;letter-spacing:.02em}
+.envelope-names span{font:italic 18px "Playfair Display",serif;color:#b18d57}
+.envelope-ornament{position:absolute;z-index:2;bottom:8px;left:0;right:0;text-align:center;color:#b18d57;font-size:17px}
+.envelope-flap{position:absolute;z-index:4;left:0;right:0;top:18px;height:58%;background:linear-gradient(180deg,#fff6e4,#e6d0a8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;backface-visibility:hidden;transition:transform .85s cubic-bezier(.2,.72,.25,1)}
+.envelope-seal{position:absolute;z-index:6;left:50%;top:59%;transform:translate(-50%,-50%);width:76px;height:76px;border:2px solid #e6d0a7;border-radius:50%;background:radial-gradient(circle at 35% 28%,#d9bd89,#a47d48 72%);color:#fffaf0;font:9px "Playfair Display",serif;letter-spacing:.09em;box-shadow:0 3px 9px #70512d55,inset 0 0 0 3px #b28e59;cursor:pointer;padding:0 5px}
+.envelope-seal:after{content:"";position:absolute;inset:7px;border:1px solid #f1dfbd;border-radius:50%;pointer-events:none}
+.envelope-wrap.open .envelope-flap{transform:rotateX(180deg);z-index:1}
+.envelope-wrap.open .envelope-letter{transform:translateY(-75px);z-index:5}
+.envelope-wrap.open .envelope-seal{opacity:0;pointer-events:none;transition:opacity .25s}
+.gate-date{font:10px "Playfair Display",serif;letter-spacing:.22em;color:#a88758;margin-top:8px}
+.gate-inner .gate-kicker{margin-bottom:22px}
+@media(max-width:560px){.envelope-wrap{height:220px;width:min(88vw,340px)}.envelope-names{font-size:11px}}
+
 </style>
 </head>
 <body class="gate-active">
 <div class="invite-gate" id="inviteGate" role="dialog" aria-label="Wedding invitation envelope">
   <div class="gate-inner">
     <div class="gate-kicker">YOU ARE CORDIALLY INVITED</div>
-    <div class="scroll-wrap" id="envelope" aria-label="Wedding invitation scroll">
-      <div class="scroll-paper"><div class="scroll-paper-inner"><span class="scroll-flower">❦</span><span class="scroll-title">Khant &amp; Enn Gyin</span><span class="scroll-small">WEDDING INVITATION</span><span class="scroll-flower">✧</span></div></div>
-      <div class="scroll-rod scroll-rod-top"><i></i></div>
-      <div class="scroll-rod scroll-rod-bottom"><i></i></div>
-      <div class="scroll-tassel"></div>
+    <div class="envelope-wrap" id="envelope" aria-label="Sealed wedding invitation envelope">
+      <div class="envelope-letter">
+        <span class="letter-flower">❦</span>
+        <span class="letter-title">Khant &amp; Enn Gyin</span>
+        <span class="letter-small">WEDDING INVITATION</span>
+        <span class="letter-date">2 MARCH 2027</span>
+      </div>
+      <div class="envelope-back"></div>
+      <div class="envelope-front">
+        <div class="envelope-names">ခန့်ထက်အောင် <span>&amp;</span> အင်ကြင်းမေသူ</div>
+        <div class="envelope-ornament">✧</div>
+      </div>
+      <div class="envelope-flap"></div>
+      <button class="envelope-seal" id="openInvitation" type="button" aria-label="Open wedding invitation">OPEN HERE</button>
     </div>
-    <div class="gate-names">ခန့်ထက်အောင် &amp; အင်ကြင်းမေသူ</div>
-    <div class="gate-date">2 MARCH 2027</div>
-    <button class="open-btn" id="openInvitation" type="button">OPEN HERE</button>
+    <div class="gate-date">WITH LOVE · 2027</div>
   </div>
 </div>
 <button class="lang" id="languageToggle" type="button">English</button>
