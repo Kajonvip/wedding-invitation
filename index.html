@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f2e9"><title>Our Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Noto+Serif+Myanmar:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2e9;--paper:#fffdf8;--ink:#453d32;--muted:#817565;--gold:#ad8b58;--line:#dfd2bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Serif Myanmar",serif;line-height:1.85}
+.wrap{max-width:900px;margin:auto;padding:18px}.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:55px 22px;background:linear-gradient(145deg,#fffdf9,#f1e8d9);border:1px solid var(--line);position:relative;margin-top:12px}
+.hero:before,.hero:after{content:"❧";position:absolute;color:#c4aa80;font-size:72px}.hero:before{top:12px;left:20px;transform:rotate(-35deg)}.hero:after{bottom:12px;right:20px;transform:rotate(145deg)}
+.eyebrow{color:var(--gold);letter-spacing:.18em;font-size:13px}.monogram{font:30px "Playfair Display",serif;color:var(--gold);margin:12px}.names{font:clamp(38px,8vw,66px)/1.3 "Playfair Display","Noto Serif Myanmar",serif;margin:20px 0}.amp{color:var(--gold);font-style:italic}.rule{height:1px;width:75px;background:var(--gold);margin:24px auto}.hero p{max-width:560px;color:var(--muted);margin:auto}.date{font:20px "Playfair Display",serif;color:var(--gold);letter-spacing:.12em;margin-top:24px}
+.btn{display:inline-block;padding:10px 20px;background:var(--gold);color:white;text-decoration:none;border:1px solid var(--gold);font:inherit;font-size:14px;margin:8px}.btn.alt{background:transparent;color:var(--gold)}
+section{text-align:center;padding:62px 12px}.title{font:30px "Playfair Display","Noto Serif Myanmar",serif;font-weight:400;margin:0}.muted{color:var(--muted);font-size:14px}.orn{color:var(--gold);font-size:24px;margin:10px}
+.count{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px}.unit{min-width:82px;padding:14px;border:1px solid var(--line);background:var(--paper)}.unit b{display:block;font:30px "Playfair Display",serif;color:var(--gold)}.unit small{font-size:11px;color:var(--muted)}
+.quote{background:#eee5d6;text-align:center;padding:42px 20px;margin:0 -18px}.quote p{font:22px "Playfair Display","Noto Serif Myanmar",serif}
+.details{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:650px;margin:28px auto}.detail{border:1px solid var(--line);background:var(--paper);padding:22px 12px}.detail h3{font-weight:500;margin:8px}.detail p{font-size:14px;color:var(--muted);margin:0}.symbol{color:var(--gold);font-size:24px}
+form{max-width:520px;margin:25px auto;padding:24px;background:var(--paper);border:1px solid var(--line)}input,select,textarea{width:100%;padding:12px;margin:7px 0;border:1px solid var(--line);background:#fffdf9;font:inherit;color:var(--ink)}button{cursor:pointer}form button{width:100%}
+footer{text-align:center;border-top:1px solid var(--line);padding:30px;color:var(--muted);font-size:13px}.lang{position:fixed;right:14px;top:14px;z-index:4;border:1px solid var(--line);background:var(--paper);padding:8px 12px;color:var(--ink);font:inherit}
+@media(max-width:560px){.wrap{padding:10px}.hero{min-height:82vh}.details{grid-template-columns:1fr}.quote{margin:0 -10px}section{padding:48px 6px}}
+</style></head>
+<body><button class="lang" id="lang">English</button><main class="wrap">
+<header class="hero"><div><div class="eyebrow" data-my="မင်္ဂလာဖိတ်ကြားလွှာ" data-en="WEDDING INVITATION">မင်္ဂလာဖိတ်ကြားလွှာ</div><div class="monogram">✧ A &amp; B ✧</div>
+<h1 class="names"><span id="groom">သတို့သားအမည်</span><br><i class="amp">&amp;</i><br><span id="bride">သတို့သမီးအမည်</span></h1><div class="rule"></div>
+<p data-my="ကျွန်ုပ်တို့၏ ဘဝခရီးလမ်းသစ် စတင်မည့် မင်္ဂလာအချိန်အခါသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။" data-en="Together with our families, we joyfully invite you to celebrate the beginning of our new journey.">ကျွန်ုပ်တို့၏ ဘဝခရီးလမ်းသစ် စတင်မည့် မင်္ဂလာအချိန်အခါသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။</p>
+<div class="date" id="heroDate">မင်္ဂလာရက် သတ်မှတ်ရန်</div><div><a class="btn" href="#details" data-my="အခမ်းအနားအသေးစိတ်" data-en="EVENT DETAILS">အခမ်းအနားအသေးစိတ်</a><a class="btn alt" href="#rsvp" data-my="တက်ရောက်ရန်ဖြေကြားမည်" data-en="RSVP">တက်ရောက်ရန်ဖြေကြားမည်</a></div></div></header>
+<section><div class="orn">✧</div><h2 class="title" data-my="မင်္ဂလာနေ့ရက်အထိ" data-en="COUNTING DOWN">မင်္ဂလာနေ့ရက်အထိ</h2><p class="muted" data-my="အတူတကွ ဆုံတွေ့ရမည့်နေ့ကို စောင့်မျှော်နေပါသည်" data-en="We can't wait to celebrate with you">အတူတကွ ဆုံတွေ့ရမည့်နေ့ကို စောင့်မျှော်နေပါသည်</p>
+<div class="count"><div class="unit"><b id="d">--</b><small>DAYS</small></div><div class="unit"><b id="h">--</b><small>HOURS</small></div><div class="unit"><b id="m">--</b><small>MINUTES</small></div><div class="unit"><b id="s">--</b><small>SECONDS</small></div></div></section>
+<div class="quote"><div class="orn">❦</div><p data-my="“နှလုံးသားနှစ်ခု၊ ဘဝတစ်ခု၊ အမှတ်တရများစွာ…”" data-en="“Two hearts, one life, a lifetime of memories…”">“နှလုံးသားနှစ်ခု၊ ဘဝတစ်ခု၊ အမှတ်တရများစွာ…”</p></div>
+<section id="details"><div class="orn">✧</div><h2 class="title" data-my="အခမ်းအနားအသေးစိတ်" data-en="THE CELEBRATION">အခမ်းအနားအသေးစိတ်</h2><div class="details">
+<div class="detail"><div class="symbol">♡</div><h3 data-my="နေ့ရက်" data-en="DATE">နေ့ရက်</h3><p id="dateText">အတည်ပြုရန်</p></div>
+<div class="detail"><div class="symbol">◷</div><h3 data-my="အချိန်" data-en="TIME">အချိန်</h3><p id="timeText">အတည်ပြုရန်</p></div>
+<div class="detail"><div class="symbol">⌖</div><h3 data-my="နေရာ" data-en="VENUE">နေရာ</h3><p id="venue">တောင်ငူ၊ မြန်မာ</p></div>
+<div class="detail"><div class="symbol">✧</div><h3 data-my="ဝတ်စားဆင်ယင်မှု" data-en="DRESS CODE">ဝတ်စားဆင်ယင်မှု</h3><p id="dress">Traditional / Elegant</p></div></div>
+<a class="btn alt" id="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Taungoo%2C%20Myanmar" data-my="Google Maps ဖြင့်ကြည့်ရန်" data-en="VIEW MAP">Google Maps ဖြင့်ကြည့်ရန်</a></section>
+<section id="rsvp"><div class="orn">✧</div><h2 class="title" data-my="တက်ရောက်မည် / မတက်ရောက်နိုင်ပါ" data-en="KINDLY RSVP">တက်ရောက်မည် / မတက်ရောက်နိုင်ပါ</h2><p class="muted" data-my="သင်၏အကြောင်းပြန်ကြားမှုကို စောင့်မျှော်နေပါသည်" data-en="Please let us know if you can join us">သင်၏အကြောင်းပြန်ကြားမှုကို စောင့်မျှော်နေပါသည်</p>
+<form id="rsvp"><input id="guest" required placeholder="အမည် / Your name"><select id="reply"><option>တက်ရောက်ပါမည် / Joyfully accepts</option><option>မတက်ရောက်နိုင်ပါ / Regretfully declines</option></select><input id="people" type="number" min="1" max="20" value="1"><textarea id="note" rows="3" placeholder="မှတ်ချက် / Message (optional)"></textarea><button class="btn" type="submit" data-my="အကြောင်းပြန်ကြားရန်" data-en="SEND RSVP">အကြောင်းပြန်ကြားရန်</button><p class="muted" id="hint">WhatsApp RSVP အတွက် ဖုန်းနံပါတ်ကို နောက်ပိုင်းထည့်သွင်းပေးပါမည်။</p></form></section>
+<footer><div class="orn">♡</div><div data-my="ချစ်ခြင်းမေတ္တာများစွာဖြင့်" data-en="WITH LOVE">ချစ်ခြင်းမေတ္တာများစွာဖြင့်</div><b>Groom &amp; Bride</b><div>© 2027 · Our Wedding</div></footer></main>
+<script>
+const CONFIG={groom:"သတို့သားအမည်",bride:"သတို့သမီးအမည်",dateISO:"",dateLabel:"ရက်စွဲ အတည်ပြုရန်",timeLabel:"အချိန် အတည်ပြုရန်",venue:"တောင်ငူ၊ မြန်မာ",dress:"Traditional / Elegant",mapQuery:"Taungoo, Myanmar",whatsapp:""};
+document.getElementById("groom").textContent=CONFIG.groom;document.getElementById("bride").textContent=CONFIG.bride;document.getElementById("dateText").textContent=CONFIG.dateLabel;document.getElementById("heroDate").textContent=CONFIG.dateLabel;document.getElementById("timeText").textContent=CONFIG.timeLabel;document.getElementById("venue").textContent=CONFIG.venue;document.getElementById("dress").textContent=CONFIG.dress;document.getElementById("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CONFIG.mapQuery);
+function tick(){if(!CONFIG.dateISO)return;let n=new Date(CONFIG.dateISO)-Date.now();let a=n>0?[Math.floor(n/864e5),Math.floor(n/36e5)%24,Math.floor(n/6e4)%60,Math.floor(n/1e3)%60]:[0,0,0,0];["d","h","m","s"].forEach((id,i)=>document.getElementById(id).textContent=String(a[i]).padStart(2,"0"))}tick();setInterval(tick,1000);
+let en=false;document.getElementById("lang").onclick=()=>{en=!en;document.querySelectorAll("[data-my]").forEach(x=>x.textContent=en?x.dataset.en:x.dataset.my);document.getElementById("lang").textContent=en?"မြန်မာ":"English"};
+document.querySelector("form").onsubmit=e=>{e.preventDefault();if(!CONFIG.whatsapp){alert("RSVP WhatsApp number is not configured yet.");return}let msg="Wedding RSVP\nName: "+guest.value+"\nReply: "+reply.value+"\nGuests: "+people.value+"\nNote: "+note.value;window.open("https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(msg),"_blank")};
+</script></body></html>
