@@ -91,6 +91,68 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 .gate-inner .gate-kicker{margin-bottom:22px}
 @media(max-width:560px){.envelope-wrap{height:220px;width:min(88vw,340px)}.envelope-names{font-size:11px}}
 
+
+/* Myanmar Royal Heritage redesign */
+:root{--cream:#fbf1df;--paper:#fffaf0;--gold:#b98232;--gold2:#e3c27e;--ink:#64251f;--muted:#8a6650;--line:#dfc18a;--maroon:#7d211e}
+body{background:#fbf1df;color:#64251f}
+.page{max-width:1120px;padding:18px 22px}
+.royal-nav{position:sticky;top:0;z-index:12;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 22px;margin:0 auto 16px;max-width:1120px;background:#fff8ebee;border:1px solid #dfc18a;box-shadow:0 5px 20px #79512a12;backdrop-filter:blur(10px)}
+.royal-brand{font:italic 22px "Playfair Display",serif;color:#8b4b20;white-space:nowrap}
+.royal-links{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.royal-links a{color:#762923;text-decoration:none;font-size:12px}
+.royal-links a:hover{color:#bd8739}
+.royal-nav .lang{position:static;flex:none;background:#fffaf0}
+.hero.royal-hero{min-height:620px;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:18px;padding:48px 42px;border:2px solid #c99b50;outline:1px solid #f8e8c8;outline-offset:-9px;background:radial-gradient(ellipse at 70% 35%,#fffdf6 0,#fbefd9 70%,#f0dfc1 100%);box-shadow:0 12px 35px #7a4a2514}
+.hero.royal-hero:before,.hero.royal-hero:after{content:"❀ ❧";font-size:38px;color:#c2944d;opacity:.8}
+.hero.royal-hero:before{top:16px;left:18px}.hero.royal-hero:after{bottom:16px;right:18px}
+.royal-couple-art{min-height:390px;display:grid;place-items:center;position:relative;border:1px solid #d8b66f;background:radial-gradient(ellipse at 50% 45%,#fff8e8 0 28%,#f1dfbd 70%,#ead3a8 100%);overflow:hidden}
+.royal-couple-art:before{content:"";position:absolute;inset:14px;border:1px solid #c99b50;pointer-events:none}
+.royal-couple-art:after{content:"❀  ❦  ❀";position:absolute;bottom:18px;color:#b8883e;font-size:26px;letter-spacing:12px}
+.couple-emblem{font-size:clamp(76px,12vw,130px);filter:drop-shadow(0 8px 7px #7b4d2b28);z-index:1}
+.couple-caption{position:absolute;top:24px;font:italic 17px "Playfair Display",serif;color:#98652d;letter-spacing:.08em}
+.royal-hero>div:last-child{padding:12px 10px}
+.royal-hero .kicker{color:#8c3d2c;letter-spacing:.12em}
+.royal-hero .monogram{color:#a96e25}
+.royal-hero .names{color:#74251f}
+.royal-hero .amp{color:#b67c31}
+.royal-hero .date{color:#9a5a20}
+.royal-hero .intro{color:#80634c}
+.btn{background:linear-gradient(135deg,#9a3026,#6e1e1d);border:1px solid #d9b66e;box-shadow:0 4px 12px #69241d20}
+.btn.outline{background:transparent;color:#8b3428;border-color:#bd8c45}
+.section-title{color:#762923}
+.unit{background:#fff9ec;border:1px solid #d8b66f;box-shadow:inset 0 0 0 3px #fffdf7}
+.unit b{color:#8a2e25}.unit small{color:#8a6650}
+.quote{background:linear-gradient(135deg,#76211f,#8c3026);border-block:3px double #d8b66f}
+.quote p{color:#fff0d1}
+.card{background:#fffaf0;border:1px solid #d8b66f;box-shadow:0 5px 18px #7b4d2b0c}
+.card .symbol,.timeline-item b{color:#a16b29}
+.photo-slot{border:2px solid #d3ad69;background:linear-gradient(145deg,#fffaf0,#f1e1c2);box-shadow:0 5px 16px #7b4d2b12}
+.photo-slot:before{color:#bd9655}
+.timeline{border-left:2px solid #d2aa63}
+.timeline-item:before{background:#8c3026;box-shadow:0 0 0 4px #f2dfbd}
+footer{border-top:3px double #d2aa63;color:#f7e7c7;background:#76211f;margin:0 -22px;padding:34px 16px}
+footer strong{color:#fff1d3}
+.envelope-wrap{filter:drop-shadow(0 18px 20px #5f351e38)}
+.envelope-back{background:linear-gradient(145deg,#f8e8c8,#fff7e6 48%,#e8cc96);border:2px solid #bd914b}
+.envelope-letter{background:linear-gradient(110deg,#fffaf0,#f5e5c5);border:1px solid #d1ad6c;color:#8b3428}
+.envelope-front{background:linear-gradient(145deg,#f8e7c4,#e4c58e)}
+.envelope-front:before{background:linear-gradient(35deg,#e2c28a 0%,#fff1d5 48%,transparent 49%)}
+.envelope-front:after{background:linear-gradient(-35deg,#e2c28a 0%,#fff1d5 48%,transparent 49%)}
+.envelope-seal{background:radial-gradient(circle at 35% 28%,#e2bd70,#8b2b24 72%);border-color:#f1dba9;box-shadow:0 3px 9px #5b211c66,inset 0 0 0 3px #b98c45}
+.open-btn{background:linear-gradient(135deg,#a33a2d,#76211f);border-color:#d7b36e}
+.gate-date,.gate-kicker{color:#8c4d24}
+.heart{color:#bd5360}
+.bouquet{filter:drop-shadow(0 3px 3px #9d794722)}
+@media(max-width:760px){
+ .royal-nav{padding:10px 12px;flex-wrap:wrap;justify-content:center}
+ .royal-links{order:3;width:100%;gap:15px}
+ .royal-brand{font-size:19px}
+ .hero.royal-hero{grid-template-columns:1fr;gap:14px;padding:42px 18px;min-height:auto}
+ .royal-couple-art{min-height:230px;max-height:260px}
+ .royal-hero>div:last-child{padding:0}
+ footer{margin:0 -10px}
+}
+
 </style>
 </head>
 <body class="gate-active">
@@ -116,6 +178,11 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
   </div>
 </div>
 <button class="lang" id="languageToggle" type="button">English</button>
+<nav class="royal-nav" aria-label="Wedding navigation">
+  <div class="royal-brand">♡ Khant &amp; Enn Gyin</div>
+  <div class="royal-links"><a href="#">Home</a><a href="#gallery">Gallery</a><a href="#timeline">Timeline</a><a href="#calendarBtn">Calendar</a></div>
+  <button class="lang" id="languageToggle" type="button">English</button>
+</nav>
 <main class="page">
 <header class="hero">
 <div>
