@@ -92,6 +92,64 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 @media(max-width:560px){.envelope-wrap{height:220px;width:min(88vw,340px)}.envelope-names{font-size:11px}}
 
 
+
+/* Mobile portrait: Myanmar Royal Heritage */
+.mobile-brand{display:none}
+@media(max-width:560px){
+  :root{--cream:#fff5e6;--paper:#fffaf1;--gold:#a87932;--gold2:#d6ad67;--ink:#6f211d;--muted:#895d4c;--line:#e6c98e}
+  body{background:#fff3e2;color:#70231f;background-image:radial-gradient(ellipse at top,#fffaf1 0%,#fff2df 72%,#f5e1c2 100%)}
+  .page{width:100%;max-width:100%;padding:0 12px 18px;overflow:hidden}
+  .mobile-brand{height:62px;display:flex;align-items:center;justify-content:center;gap:9px;color:#812923;font:italic 23px "Playfair Display",serif;border-bottom:1px solid #d9b878;position:relative;margin:0 -12px 12px;padding:0 48px;background:#fff8ed}
+  .brand-heart{font:32px Georgia,serif;color:#bd8a36}
+  .lang{top:12px;right:10px;padding:6px 9px;font-size:11px;background:#fffaf1;border-color:#d8b978;color:#76231f}
+  .hero{min-height:0;padding:30px 15px 28px;border:1px solid #d9ad61;outline:1px solid #fff9;outline-offset:-6px;background:linear-gradient(180deg,#fffaf0 0%,#fff0d9 100%);box-shadow:0 5px 18px #8a4c2020}
+  .hero:before,.hero:after{font-size:32px;color:#bd8c42}
+  .hero:before{top:8px;left:9px}.hero:after{bottom:8px;right:9px}
+  .kicker{font-size:11px;color:#8b2b25;letter-spacing:.08em}
+  .monogram{font-size:22px;color:#8d3027;margin:9px 0}
+  .names{font-size:clamp(31px,9vw,43px);line-height:1.38;color:#812923;margin:8px 0}
+  .amp{font-size:27px;color:#b88637}
+  .orn{color:#b88637;font-size:20px;margin:8px}
+  .bouquet{font-size:34px;margin:0 auto 5px}
+  .intro{font-size:13px;line-height:1.9;margin:8px auto;color:#805a49}
+  .date{font-size:24px;color:#9a5a20;margin:13px 0 0}
+  .time{font-size:13px;color:#812923}
+  .btn{background:#842821;border:1px solid #d3a653;border-radius:24px;padding:9px 19px;font-size:12px;box-shadow:0 3px 8px #70231f20}
+  section,.extra-section{padding:34px 4px;text-align:center}
+  .section-title{font-size:24px;color:#812923}
+  .sub{font-size:12px;color:#895d4c}
+  .countdown{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:17px auto 8px;max-width:360px}
+  .unit{min-width:0;padding:10px 5px;background:linear-gradient(145deg,#fffaf1,#f9e7c9);border:1px solid #d9b36d;border-radius:12px;box-shadow:0 3px 8px #8c55201a}
+  .unit b{font-size:27px;color:#812923}
+  .unit small{font-size:9px;color:#9b6b34}
+  .quote{margin:0 -12px;padding:24px 18px;background:linear-gradient(135deg,#f3e1c5,#fff5e6);border-top:1px solid #dfbd7d;border-bottom:1px solid #dfbd7d}
+  .quote p{font-size:18px;color:#812923;margin:8px 0}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:18px auto}
+  .card{padding:15px 8px;border:1px solid #d9b36d;border-radius:10px;background:#fffaf1;box-shadow:0 3px 8px #8c55201a}
+  .card .symbol{font-size:21px;color:#a87932}
+  .card h3{font-size:13px;color:#812923;margin:5px}
+  .card p{font-size:12px;color:#895d4c}
+  .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:17px auto}
+  .photo-slot{min-height:125px;padding:6px;border:1px solid #d6ad67;border-radius:10px;background:linear-gradient(145deg,#fffaf1,#f3e1c5)}
+  .photo-slot:before{font-size:27px}
+  .photo-slot span{font-size:10px;line-height:1.6}
+  .timeline{margin:18px auto 0}
+  .calendar-btn{border:1px solid #d5a653;background:#842821;color:#fff8ed;border-radius:24px;padding:10px 18px;font-size:12px}
+  footer{margin:0 -12px;padding:26px 12px;background:linear-gradient(135deg,#7d211f,#9b342b);color:#f8e6bf;border-top:3px solid #d6ad67}
+  footer strong{color:#fff0c9}
+  .envelope-wrap{width:min(88vw,340px);height:210px}
+  .envelope-back{background:linear-gradient(145deg,#f2dfbd,#fff6e6 48%,#e5c993);border-color:#c59a52}
+  .envelope-front{background:linear-gradient(145deg,#f6e8cb,#e8d0a2)}
+  .envelope-seal{background:radial-gradient(circle at 35% 28%,#bd8a3d,#842821 72%);border-color:#e9cf91}
+  .invite-gate{background:radial-gradient(circle at center,#fffaf1 0,#f7e8ce 72%,#e9d1a7 100%)}
+}
+@media(max-width:380px){
+  .mobile-brand{font-size:20px}
+  .names{font-size:30px}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .photo-slot{min-height:130px}
+}
+
 </style>
 </head>
 <body class="gate-active">
@@ -117,6 +175,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
   </div>
 </div>
 <main class="page">
+<div class="mobile-brand"><span class="brand-heart">♡</span><span>Khant &amp; Enn Gyin</span></div>
 <header class="hero">
 <div>
 <div class="kicker" data-my="မင်္ဂလာဖိတ်ကြားလွှာ" data-en="WEDDING INVITATION">မင်္ဂလာဖိတ်ကြားလွှာ</div>
