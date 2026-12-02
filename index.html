@@ -150,6 +150,43 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
   .photo-slot{min-height:130px}
 }
 
+
+/* Royal Myanmar invitation details: floral envelope + portrait hero */
+.hero-photo-placeholder{display:none}
+.envelope-wrap{background:radial-gradient(ellipse at center,#fff9ec 0%,#f0dfbd 100%);border:1px solid #caa15e;border-radius:8px;padding:0}
+.envelope-back{background:linear-gradient(145deg,#f7e8ca,#fff8e9 48%,#e6c991);border:1px solid #c59a52;box-shadow:inset 0 0 0 5px #fff6e7,inset 0 0 0 6px #d4b477}
+.envelope-front{background:linear-gradient(145deg,#f8edda 0%,#e7cf9f 100%);filter:drop-shadow(0 2px 2px #916b3520)}
+.envelope-flap{background:linear-gradient(180deg,#fff9eb,#e5c88f);border-bottom:1px solid #c59a52}
+.envelope-blooms{position:absolute;z-index:5;bottom:8px;color:#a87b36;font:25px Georgia,serif;line-height:1;text-shadow:0 1px #fff4;pointer-events:none}
+.envelope-blooms span{display:block;color:#f3e5c9;font-size:20px;margin:2px 0}
+.envelope-blooms-left{left:8px;transform:rotate(-24deg)}
+.envelope-blooms-right{right:8px;transform:rotate(24deg)}
+.envelope-seal{background:radial-gradient(circle at 35% 28%,#e0bd72 0%,#b78335 48%,#842821 100%);border:3px double #f4dfae;box-shadow:0 4px 12px #70451f66,inset 0 0 0 3px #c99b4e}
+.envelope-seal:before{content:"✿";position:absolute;inset:0;display:grid;place-items:center;color:#fff1d1;font:26px Georgia,serif;text-shadow:0 1px 2px #7b4b1d}
+.envelope-seal{font-size:0}
+@media(max-width:560px){
+ .hero{display:grid;grid-template-columns:1fr;gap:12px;min-height:0;padding:18px 13px 22px;background:linear-gradient(180deg,#fff9ec,#f7e7ca);border:1px solid #cda45f;outline:1px solid #fff9;box-shadow:0 8px 22px #8a4c2022}
+ .hero-photo-placeholder{display:flex;position:relative;min-height:245px;width:100%;align-items:flex-end;justify-content:center;flex-direction:column;gap:5px;padding:18px 14px;border:1px solid #cba15d;border-radius:48% 48% 12px 12px / 32% 32% 12px 12px;background:radial-gradient(ellipse at 50% 30%,#fff8e8 0%,#ecd8b2 55%,#b88b4d 100%);box-shadow:inset 0 0 0 5px #fff8e8,inset 0 0 0 7px #d2ad6b;overflow:hidden;color:#7d2922;text-align:center}
+ .hero-photo-placeholder:before{content:"";position:absolute;inset:14px;border:1px solid #fff2d4;border-radius:48% 48% 8px 8px / 32% 32% 8px 8px;background:linear-gradient(180deg,#fff7e8aa 0%,#ead3aa66 100%)}
+ .hero-photo-placeholder:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-45px;height:125px;border-radius:50% 50% 0 0;background:linear-gradient(180deg,#a77a42aa,#6d2825cc);border-top:2px solid #e8c77f}
+ .hero-photo-placeholder strong,.hero-photo-placeholder small,.photo-flower{position:relative;z-index:1}
+ .hero-photo-placeholder strong{font:italic 24px "Playfair Display",serif;color:#812923;text-shadow:0 1px #fff}
+ .hero-photo-placeholder small{font:9px "Playfair Display",serif;letter-spacing:.2em;color:#875b30}
+ .photo-flower{font:30px Georgia,serif;color:#fff2d2;text-shadow:0 2px 5px #875b30}
+ .hero-copy{text-align:center;position:relative;z-index:1}
+ .hero:before{top:8px;left:8px}.hero:after{bottom:8px;right:8px}
+ .names{font-size:clamp(30px,8.5vw,40px)}
+ .envelope-wrap{width:min(88vw,350px);height:224px;margin-bottom:24px;border-radius:9px}
+ .envelope-back{inset:16px 0 0}
+ .envelope-front{inset:16px 0 0}
+ .envelope-flap{top:16px}
+ .envelope-blooms{bottom:5px;font-size:23px}
+ .envelope-seal{width:72px;height:72px}
+ .gate-kicker{color:#8a2924}
+ .gate-date{color:#8a2924}
+ .invite-gate{background:radial-gradient(circle at center,#fffaf0 0%,#f6e7cb 70%,#e5c993 100%)}
+}
+
 </style>
 </head>
 <body class="gate-active">
@@ -164,6 +201,8 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
         <span class="letter-date">2 MARCH 2027</span>
       </div>
       <div class="envelope-back"></div>
+      <div class="envelope-blooms envelope-blooms-left" aria-hidden="true">✿<span>❀</span>✽</div>
+      <div class="envelope-blooms envelope-blooms-right" aria-hidden="true">✽<span>❀</span>✿</div>
       <div class="envelope-front">
         <div class="envelope-names">ခန့်ထက်အောင် <span>&amp;</span> အင်ကြင်းမေသူ</div>
         <div class="envelope-ornament">✧</div>
@@ -177,7 +216,8 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 <main class="page">
 <div class="mobile-brand"><span class="brand-heart">♡</span><span>Khant &amp; Enn Gyin</span></div>
 <header class="hero">
-<div>
+<div class="hero-photo-placeholder" aria-label="Couple photo placeholder"><span class="photo-flower">✿</span><strong>Khant &amp; Enn Gyin</strong><small>OUR WEDDING PORTRAIT</small><span class="photo-flower">❀</span></div>
+<div class="hero-copy">
 <div class="kicker" data-my="မင်္ဂလာဖိတ်ကြားလွှာ" data-en="WEDDING INVITATION">မင်္ဂလာဖိတ်ကြားလွှာ</div>
 <div class="monogram">✧ Khant &amp; Enn Gyin ✧</div>
 <h1 class="names"><span id="groom">ခန့်ထက်အောင်</span><br><span class="amp">&amp;</span><br><span id="bride">အင်ကြင်းမေသူ</span></h1>
@@ -187,6 +227,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 <div class="date">2 MARCH 2027</div>
 <div class="time" data-my="မနက် ၈:၀၀ နာရီ" data-en="8:00 AM">မနက် ၈:၀၀ နာရီ</div>
 <a class="btn" href="#details" data-my="အခမ်းအနားအသေးစိတ်" data-en="EVENT DETAILS">အခမ်းအနားအသေးစိတ်</a>
+</div>
 </div>
 </header>
 <section id="countSection">
@@ -222,7 +263,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
     <div class="photo-slot"><span>Couple Photo 03<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
   </div>
 </section>
-<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><div class="form-note" data-my="OPEN HERE ကို နှိပ်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပြီး အလိုအလျောက် Loop ပြန်ဖွင့်နေပါမည်။" data-en="Music starts when you tap OPEN HERE and loops continuously.">စာအိတ်ဖွင့်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပါမည်။ အသံဖွင့်/ပိတ်ရန် ဘယ်ဘက်အောက်ထောင့်ရှိ Music ခလုတ်ကို နှိပ်ပါ။</div></div>
+<div class="quote"><div class="orn">♫</div><p data-my="ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး" data-en="A melody of love">ချစ်ခြင်းမေတ္တာ၏ တေးသွားလေး</p><div class="form-note" data-my="OPEN HERE ကို နှိပ်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပြီး အလိုအလျောက် Loop ပြန်ဖွင့်နေပါမည်။" data-en="Music starts when you tap OPEN HERE and loops continuously.">OPEN HERE ကို နှိပ်လိုက်သည်နှင့် သီချင်းစတင်ဖွင့်ပြီး အလိုအလျောက် Loop ပြန်ဖွင့်နေပါမည်။</div></div>
 <section class="extra-section" id="timeline">
   <div class="orn">✧</div><h2 class="section-title" data-my="မင်္ဂလာအခမ်းအနား အစီအစဉ်" data-en="WEDDING TIMELINE">မင်္ဂလာအခမ်းအနား အစီအစဉ်</h2>
   <div class="timeline">
@@ -294,15 +335,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
     },1300);
   }
 
-  var english = false;
-  document.getElementById("languageToggle").addEventListener("click",function(){
-    english = !english;
-    document.querySelectorAll("[data-my][data-en]").forEach(function(el){
-      el.textContent = english ? el.getAttribute("data-en") : el.getAttribute("data-my");
-    });
-    this.textContent = english ? "မြန်မာ" : "English";
-    document.documentElement.lang = english ? "en" : "my";
-  });
+
 })();
 </script>
 </body>
