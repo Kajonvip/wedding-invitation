@@ -191,6 +191,87 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 .bouquet-art{width:min(210px,62vw);height:auto;margin:2px auto 9px;filter:drop-shadow(0 5px 5px #9d794722)}
 .bouquet-art svg{display:block;width:100%;height:auto;overflow:visible}
 @media(max-width:560px){.bouquet-art{width:min(185px,58vw);margin:0 auto 6px}}
+
+/* Reference design recreation: ivory floral invitation, portrait layout */
+:root{--cream:#fff1dc;--paper:#fff8eb;--gold:#c18b37;--gold2:#e5bd70;--ink:#76211e;--muted:#8d5949;--line:#e6c58a}
+body{background:#fff1dc;color:#76211e;background-image:radial-gradient(ellipse at 50% 5%,#fffdf5 0,#fff2df 62%,#f1d9b6 100%)}
+.page{max-width:760px;padding:12px 16px 20px}
+.mobile-brand{display:flex!important;align-items:center;justify-content:center;gap:8px;margin:0 -16px 10px;padding:12px 42px 10px;height:auto;min-height:58px;background:transparent;border:0;color:#76211e}
+.brand-heart{color:#c28b36}.brand-title{font-size:clamp(16px,4vw,22px);font-weight:700;color:#76211e}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:10px;min-height:0;padding:22px 14px 20px;border:1px solid #d5a34e;outline:1px solid #fff9;outline-offset:-7px;border-radius:4px;overflow:hidden;background:linear-gradient(180deg,#fff8e9,#f7e5c8);box-shadow:0 8px 22px #8c56221c}
+.hero:before,.hero:after{content:"✿  ❀  ✿";font-family:Georgia,serif;font-size:25px;letter-spacing:3px;color:#d6ad69;opacity:.9;text-shadow:0 1px #fff;position:absolute;pointer-events:none}
+.hero:before{top:7px;left:8px;transform:none}.hero:after{right:8px;bottom:7px;transform:none}
+.hero-photo-placeholder{display:flex;min-height:340px;width:100%;align-items:center;justify-content:center;flex-direction:column;gap:8px;padding:18px 10px;border:1px solid #d0a257;border-radius:48% 48% 9px 9px/35% 35% 9px 9px;background:radial-gradient(ellipse at 50% 28%,#fffaf0 0%,#eed9b5 60%,#d1ad70 100%);box-shadow:inset 0 0 0 5px #fff8e8,inset 0 0 0 7px #d2ad6b;color:#7d2922;text-align:center;position:relative;overflow:hidden}
+.hero-photo-placeholder:before{content:"";position:absolute;inset:13px;border:1px solid #fff0cc;border-radius:inherit;background:linear-gradient(180deg,#fff8e8aa,#d9b77b33)}
+.hero-photo-placeholder:after{content:"";position:absolute;left:-12%;right:-12%;bottom:-40px;height:100px;border-radius:50% 50% 0 0;background:linear-gradient(180deg,#c9a66b88,#7a2a25cc);border-top:2px solid #e8c77f}
+.hero-photo-placeholder strong,.hero-photo-placeholder small,.photo-flower{position:relative;z-index:1}
+.hero-photo-placeholder strong{font:italic 20px "Playfair Display",serif;color:#812923}
+.hero-photo-placeholder small{font:8px "Playfair Display",serif;letter-spacing:.12em;color:#875b30}
+.photo-flower{font:28px Georgia,serif;color:#fff5d9;text-shadow:0 2px 5px #875b30}
+.hero-copy{text-align:center;position:relative;z-index:1;min-width:0}
+.names{font-size:clamp(25px,6vw,39px);line-height:1.45;color:#76211e;margin:8px 0}
+.amp{font-size:24px;color:#b77e2e}.hero-copy>.orn{margin:5px 0;color:#c18b37}
+.bouquet-art{display:none!important}
+.intro{font-size:11px;line-height:1.8;margin:8px auto;color:#805a49}
+.date{font-size:clamp(17px,4vw,24px);color:#76211e;margin:10px 0 0;letter-spacing:.04em}
+.time{font-size:12px;color:#76211e}
+.btn{background:#812923;border:1px solid #d4a653;border-radius:24px;padding:8px 13px;font-size:10px}
+.showcase-envelope{height:175px;max-width:650px;margin:-2px auto 12px;position:relative;overflow:hidden;border:1px solid #d3a85e;border-radius:5px;background:linear-gradient(145deg,#f8e9c9,#fff8e8 48%,#e8d2a8);box-shadow:inset 0 0 0 6px #fff7e7,0 7px 18px #8a54251c;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.showcase-envelope:before,.showcase-envelope:after{content:"";position:absolute;inset:0;pointer-events:none}
+.showcase-envelope:before{background:linear-gradient(35deg,#e8d1a6 0%,#fff6e4 49%,transparent 50%);clip-path:polygon(0 100%,0 0,50% 63%)}
+.showcase-envelope:after{background:linear-gradient(-35deg,#e8d1a6 0%,#fff6e4 49%,transparent 50%);clip-path:polygon(100% 100%,100% 0,50% 63%)}
+.showcase-envelope-flap{position:absolute;inset:0 0 auto;height:70%;background:linear-gradient(180deg,#fff8e8,#e7ce9f);clip-path:polygon(0 0,100% 0,50% 100%);border-bottom:1px solid #c99e57}
+.showcase-envelope-seal{position:absolute;z-index:2;left:50%;top:65%;transform:translate(-50%,-50%);width:70px;height:70px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 35% 28%,#bd8a3d,#842821 72%);border:3px double #f3dca8;box-shadow:inset 0 0 0 4px #a56b31;color:#fff0c9;font-size:30px}
+#countSection{padding:20px 4px 25px}
+#countSection .section-title{font-family:"Noto Serif Myanmar",serif;font-size:20px;color:#76211e}
+#countSection .sub{font-size:11px}
+.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px auto 0}
+.unit{min-width:0;padding:8px 3px;background:linear-gradient(145deg,#fffaf1,#f8e7ca);border:1px solid #d9ae62;border-radius:8px;box-shadow:0 3px 8px #8c55201a}
+.unit b{font-size:clamp(19px,5vw,28px);color:#76211e}.unit small{font-size:8px;color:#8e5b32}
+.quote{margin:0 -16px;padding:18px;background:linear-gradient(135deg,#f3e1c5,#fff5e6);border-block:1px solid #dfbd7d}
+.cards{gap:8px}.card{border:1px solid #d9b36d;border-radius:9px;background:#fffaf1;box-shadow:0 3px 8px #8c55201a}
+.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.photo-slot{min-height:125px;border:2px solid #d4a653;border-radius:13px;background:linear-gradient(145deg,#fffaf1,#e8d5b4);box-shadow:inset 0 0 0 3px #fff8e8}
+.photo-slot:before{color:#bd9654;font-size:28px}
+.timeline{border-color:#d9ae62}.timeline-item:before{background:#a12d27;box-shadow:0 0 0 4px #f3dfbd}
+.calendar-btn{border:1px solid #d5a653;background:#842821;color:#fff8ed;border-radius:24px;padding:10px 18px;font-size:12px}
+footer{margin:0 -16px -20px;padding:30px 14px;background:linear-gradient(135deg,#721d1d,#982f27);color:#f8e6bf;border-top:4px solid #d6ad67}
+footer strong{color:#fff0c9}
+.orn{color:#c18b37}.orn:before,.orn:after{color:#c18b37}
+@media(max-width:560px){
+ .page{padding:8px 10px 18px}
+ .mobile-brand{margin:0 -10px 8px}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:7px;padding:22px 8px 18px}
+ .hero-photo-placeholder{min-height:260px;padding:10px 5px}
+ .hero-photo-placeholder strong{font-size:16px}
+ .photo-flower{font-size:23px}
+ .names{font-size:clamp(21px,6.4vw,30px);line-height:1.55}
+ .amp{font-size:19px}
+ .intro{font-size:10px}
+ .date{font-size:17px}
+ .time{font-size:10px}
+ .hero-copy .btn{padding:7px 9px;font-size:9px}
+ .showcase-envelope{height:145px;margin:0 auto 5px}
+ .showcase-envelope-seal{width:58px;height:58px;font-size:25px}
+ #countSection{padding:17px 2px 22px}
+ #countSection .section-title{font-size:17px}
+ .countdown{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ .unit{padding:7px 1px;border-radius:7px}
+ .unit b{font-size:20px}
+ .unit small{font-size:7px;letter-spacing:.04em}
+ .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .photo-slot{min-height:95px;padding:4px;border-radius:9px}
+ .photo-slot span{font-size:8px}
+ .quote{margin:0 -10px}
+ footer{margin:0 -10px -18px}
+}
+@media(max-width:360px){
+ .hero{grid-template-columns:.95fr 1.05fr}
+ .hero-photo-placeholder{min-height:230px}
+ .names{font-size:20px}
+ .unit b{font-size:18px}
+}
+
 </style>
 </head>
 <body class="gate-active">
@@ -271,6 +352,10 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 </div>
 </div>
 </header>
+<div class="showcase-envelope" aria-label="Decorative wedding invitation envelope">
+  <div class="showcase-envelope-flap"></div>
+  <div class="showcase-envelope-seal">✿</div>
+</div>
 <section id="countSection">
 <div class="orn">✧</div>
 <h2 class="section-title" data-my="မင်္ဂလာနေ့ရက်အထိ" data-en="COUNTING DOWN">မင်္ဂလာနေ့ရက်အထိ</h2>
