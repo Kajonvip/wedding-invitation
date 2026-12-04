@@ -2,532 +2,114 @@
 <html lang="my">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8f4ec">
-<title>Khant & Enn Gyin | Wedding Invitation</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8efe1">
+<meta name="description" content="ခန့်ထက်အောင် နှင့် အင်ကြင်းမေသူတို့၏ မင်္ဂလာဧည့်ခံ ဖိတ်ကြားလွှာ">
+<title>ခန့်ထက်အောင် & အင်ကြင်းမေသူ | မင်္ဂလာဖိတ်ကြားလွှာ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Noto+Serif+Myanmar:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Myanmar:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#f8f4ec;--paper:#fffdf8;--gold:#ad8952;--gold2:#d7c29d;--ink:#4b4034;--muted:#817667;--line:#e7dcc9}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Noto Serif Myanmar",serif;line-height:1.9}
-button,a{font:inherit}.page{max-width:900px;margin:auto;padding:18px}.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:60px 22px;position:relative;background:radial-gradient(circle at top,#fff 0,#fffdf8 48%,#f1e8d9 100%);border:1px solid var(--gold2);outline:1px solid #fff;outline-offset:-8px}
-.hero:before,.hero:after{content:"❧";position:absolute;color:var(--gold2);font-size:58px}.hero:before{top:16px;left:24px;transform:rotate(-35deg)}.hero:after{bottom:16px;right:24px;transform:rotate(145deg)}
-.kicker{font-size:13px;letter-spacing:.18em;color:var(--gold)}.monogram{font:clamp(22px,5vw,30px) "Playfair Display",serif;color:var(--gold);margin:16px 0;letter-spacing:.04em}.names{font-size:clamp(32px,7vw,58px);font-weight:500;line-height:1.55;margin:12px 0}.amp{font:italic 34px "Playfair Display",serif;color:var(--gold)}.orn{color:var(--gold);font-size:25px;margin:15px}.intro{max-width:570px;margin:15px auto;color:var(--muted);font-size:15px}.date{font:clamp(21px,4vw,28px) "Playfair Display",serif;letter-spacing:.08em;color:var(--gold);margin:24px 0 4px}.time{font-size:15px;color:var(--muted)}
-.lang{position:fixed;z-index:5;right:14px;top:14px;background:var(--paper);border:1px solid var(--line);color:var(--ink);padding:8px 13px;border-radius:30px;cursor:pointer}
-.btn{display:inline-block;text-decoration:none;background:var(--gold);color:white;padding:10px 22px;margin:10px 5px;border-radius:2px;font-size:14px}.btn.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
-section{text-align:center;padding:58px 12px}.section-title{font:30px "Playfair Display","Noto Serif Myanmar",serif;font-weight:400;margin:0}.sub{color:var(--muted);font-size:14px}
-.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px auto}.unit{min-width:78px;padding:13px 10px;background:var(--paper);border:1px solid var(--line)}.unit b{display:block;font:30px "Playfair Display",serif;color:var(--gold)}.unit small{font:10px Arial,sans-serif;letter-spacing:.12em;color:var(--muted)}
-.quote{background:#efe7d9;padding:38px 20px;text-align:center;margin:0 -18px}.quote p{font:italic 22px "Playfair Display","Noto Serif Myanmar",serif;color:#76634b}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:650px;margin:28px auto}.card{background:var(--paper);border:1px solid var(--line);padding:22px 12px}.card .symbol{font-size:25px;color:var(--gold)}.card h3{font-weight:500;margin:8px}.card p{font-size:14px;color:var(--muted);margin:0;overflow-wrap:anywhere}
-footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;color:var(--muted);font-size:13px}
-.invite-gate{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at center,#fffdf8 0,#f4ead9 72%,#ead9bd 100%);transition:opacity .9s ease,visibility .9s ease}.invite-gate.is-open{opacity:0;visibility:hidden;pointer-events:none}.gate-inner{text-align:center;width:min(100%,440px);animation:gateFade .9s ease both}@keyframes gateFade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.gate-kicker{font:11px "Playfair Display",serif;letter-spacing:.28em;color:#a88758;margin-bottom:30px;text-transform:uppercase}.gate-kicker:after{content:"";display:block;width:42px;height:1px;background:#cdb58d;margin:15px auto 0}.scroll-wrap{position:relative;width:min(84vw,340px);height:230px;margin:0 auto 30px;perspective:1000px;filter:drop-shadow(0 18px 18px #725a382b);isolation:isolate}
-.scroll-paper{position:absolute;left:9%;right:9%;top:50%;height:0;transform:translateY(-50%);overflow:hidden;background:linear-gradient(100deg,#f1e5ca 0%,#fffdf5 13%,#fffaf0 50%,#fffdf7 87%,#e9d8b7 100%);border-left:1px solid #cbb184;border-right:1px solid #cbb184;box-shadow:inset 0 0 18px #9d79451c;transition:height 1.15s cubic-bezier(.2,.72,.25,1);z-index:1}
-.scroll-paper-inner{height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:#9d7947;opacity:0;transform:translateY(10px);transition:opacity .65s ease .45s,transform .65s ease .45s}
-.scroll-title{font:clamp(19px,5vw,25px) "Playfair Display",serif;letter-spacing:.025em}.scroll-small{font:9px "Playfair Display",serif;letter-spacing:.22em;color:#ae9367}.scroll-flower{font:23px Georgia,serif;color:#b49a70}
-.scroll-rod{position:absolute;left:4%;right:4%;height:20px;border-radius:12px;background:linear-gradient(180deg,#f9edcf 0%,#c7a66e 28%,#a9844c 53%,#e7d2a8 78%,#b18d57 100%);border:1px solid #a98752;box-shadow:0 4px 7px #725a3830;z-index:3;transition:transform 1s cubic-bezier(.2,.72,.25,1)}
-.scroll-rod:before,.scroll-rod:after{content:"";position:absolute;top:3px;width:10px;height:12px;border-radius:50%;background:linear-gradient(90deg,#8d6939,#f4e2b9,#a47d46);border:1px solid #987343}.scroll-rod:before{left:-5px}.scroll-rod:after{right:-5px}
-.scroll-rod i{position:absolute;left:50%;top:50%;width:34px;height:4px;transform:translate(-50%,-50%);border-radius:5px;background:#f3e2bd;box-shadow:0 1px 2px #6d512b55}
-.scroll-rod-top{top:calc(50% - 10px)}.scroll-rod-bottom{top:calc(50% - 10px)}
-.scroll-tassel{position:absolute;z-index:4;left:50%;top:calc(50% + 9px);width:2px;height:0;background:#a77f49;transform:translateX(-50%);transition:height .45s ease,opacity .3s}
-.scroll-wrap.open .scroll-paper{height:190px}
-.scroll-wrap.open .scroll-paper-inner{opacity:1;transform:translateY(0)}
-.scroll-wrap.open .scroll-rod-top{transform:translateY(-101px)}
-.scroll-wrap.open .scroll-rod-bottom{transform:translateY(101px)}
-.scroll-wrap.open .scroll-tassel{height:22px;opacity:0}
-.open-btn{border:1px solid #b79561;background:linear-gradient(135deg,#b89560,#947044);color:#fffdf7;padding:13px 34px;letter-spacing:.2em;font:12px "Playfair Display",serif;cursor:pointer;border-radius:3px;box-shadow:0 8px 18px #806b4930;transition:transform .2s,box-shadow .2s}.open-btn:active{transform:translateY(1px);box-shadow:0 3px 8px #806b4925}body.gate-active{overflow:hidden}body.gate-active .page,body.gate-active .lang{visibility:hidden}.page,.lang{transition:visibility .1s}
-@media(max-width:560px){.page{padding:10px}.hero{min-height:84vh;padding:55px 16px}.hero:before,.hero:after{font-size:42px}.cards{grid-template-columns:1fr}.quote{margin:0 -10px}section{padding:46px 5px}}
-
-
-/* Delicate floral corner ornaments */
-.hero{overflow:hidden}
-.hero:before,.hero:after{content:"❀";position:absolute;color:#c5a875;font-family:Georgia,serif;font-size:42px;line-height:1;opacity:.78;text-shadow:0 1px 0 #fff8}
-.hero:before{top:18px;left:20px;transform:rotate(-18deg)}
-.hero:after{content:"❀";bottom:18px;right:20px;transform:rotate(18deg)}
-.hero{background-image:radial-gradient(circle at top,#fff 0,#fffdf8 48%,#f1e8d9 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23c9ad78' stroke-width='1' opacity='.22'%3E%3Cpath d='M8 8 Q30 8 30 30 Q8 30 8 8 M8 8 Q8 30 30 30 M112 8 Q90 8 90 30 Q112 30 112 8 M112 8 Q112 30 90 30 M8 112 Q30 112 30 90 Q8 90 8 112 M8 112 Q8 90 30 90 M112 112 Q90 112 90 90 Q112 90 112 112 M112 112 Q112 90 90 90'/%3E%3C/g%3E%3C/svg%3E")}
-.orn{position:relative}
-.orn:before,.orn:after{content:"❧";display:inline-block;color:#c5a875;font:18px Georgia,serif;margin:0 12px;opacity:.8}
-@media(max-width:560px){.hero:before,.hero:after{font-size:32px}.hero:before{top:13px;left:13px}.hero:after{bottom:13px;right:13px}}
-
-/* Wedding extras */
-.extra-section{padding:52px 12px;text-align:center}
-.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:720px;margin:25px auto}
-.photo-slot{min-height:190px;border:1px solid var(--gold2);background:linear-gradient(145deg,#fffdf8,#eee2ce);display:grid;place-items:center;padding:12px;position:relative;overflow:hidden}
-.photo-slot:before{content:"❦";font:38px Georgia,serif;color:#c8ad7d;opacity:.8}
-.photo-slot span{font-size:12px;color:var(--muted)}
-.form-note{font-size:12px;color:var(--muted);line-height:1.7;margin-top:12px}
-.timeline{max-width:540px;margin:24px auto;text-align:left;border-left:1px solid var(--gold2);padding-left:22px}
-.timeline-item{position:relative;padding:0 0 22px}
-.timeline-item:before{content:"";position:absolute;left:-28px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #eadfc9}
-.timeline-item b{font:18px "Playfair Display",serif;color:var(--gold)}
-.timeline-item p{margin:3px 0;color:var(--muted);font-size:14px}
-.petals-layer{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:7}
-.heart{position:absolute;top:-35px;color:#d58b9b;opacity:.78;font-size:17px;line-height:1;animation:heartFall linear forwards;filter:drop-shadow(0 1px 2px #9b526022)}
-@keyframes heartFall{0%{transform:translate3d(0,-30px,0) rotate(-15deg) scale(.8);opacity:0}10%{opacity:.82}55%{transform:translate3d(calc(var(--drift)*.55),55vh,0) rotate(18deg) scale(1.05)}100%{transform:translate3d(var(--drift),110vh,0) rotate(35deg) scale(.85);opacity:0}}
-.bouquet{font-size:42px;line-height:1.2;margin:2px auto 8px;filter:drop-shadow(0 3px 3px #9d794722)}
-@media(max-width:560px){.gallery-grid{grid-template-columns:1fr 1fr}.photo-slot{min-height:145px}.photo-slot{min-height:145px}}
-@media(prefers-reduced-motion:reduce){.heart{display:none!important}*{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
-
-
-/* Sealed wedding envelope intro */
-.envelope-wrap{position:relative;width:min(86vw,360px);height:238px;margin:0 auto 24px;perspective:1100px;filter:drop-shadow(0 18px 18px #725a3830);isolation:isolate}
-.envelope-back{position:absolute;inset:18px 0 0;background:linear-gradient(145deg,#f3e5c9,#fffaf0 48%,#e8d5b2);border:1px solid #c6a875;border-radius:5px;z-index:1}
-.envelope-letter{position:absolute;z-index:2;left:9%;right:9%;top:22px;height:180px;background:linear-gradient(110deg,#fffdf7,#f8eedc);border:1px solid #dfcda9;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#9d7947;gap:5px;transition:transform .9s ease .15s}
-.letter-flower{font:24px Georgia,serif}.letter-title{font:23px "Playfair Display",serif}.letter-small{font:9px "Playfair Display",serif;letter-spacing:.22em}.letter-date{font:11px "Playfair Display",serif;letter-spacing:.14em;margin-top:5px}
-.envelope-front{position:absolute;inset:18px 0 0;z-index:3;background:linear-gradient(145deg,#f4e8d0,#e7d4b1);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:4px}
-.envelope-front:before,.envelope-front:after{content:"";position:absolute;inset:0;pointer-events:none}
-.envelope-front:before{background:linear-gradient(35deg,#e4cfaa 0%,#f8eedc 48%,transparent 49%);clip-path:polygon(0 100%,0 0,50% 58%)}
-.envelope-front:after{background:linear-gradient(-35deg,#e4cfaa 0%,#f8eedc 48%,transparent 49%);clip-path:polygon(100% 100%,100% 0,50% 58%)}
-.envelope-names{position:absolute;z-index:2;bottom:28px;left:0;right:0;text-align:center;color:#927044;font-size:13px;letter-spacing:.02em}
-.envelope-names span{font:italic 18px "Playfair Display",serif;color:#b18d57}
-.envelope-ornament{position:absolute;z-index:2;bottom:8px;left:0;right:0;text-align:center;color:#b18d57;font-size:17px}
-.envelope-flap{position:absolute;z-index:4;left:0;right:0;top:18px;height:58%;background:linear-gradient(180deg,#fff6e4,#e6d0a8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;backface-visibility:hidden;transition:transform .85s cubic-bezier(.2,.72,.25,1)}
-.envelope-seal{position:absolute;z-index:10;pointer-events:auto;touch-action:manipulation;left:50%;top:59%;transform:translate(-50%,-50%);width:76px;height:76px;border:2px solid #e6d0a7;border-radius:50%;background:radial-gradient(circle at 35% 28%,#d9bd89,#a47d48 72%);color:#fffaf0;font:9px "Playfair Display",serif;letter-spacing:.09em;box-shadow:0 3px 9px #70512d55,inset 0 0 0 3px #b28e59;cursor:pointer;padding:0 5px}
-.envelope-seal:after{content:"";position:absolute;inset:7px;border:1px solid #f1dfbd;border-radius:50%;pointer-events:none}
-.envelope-wrap.open .envelope-flap{transform:rotateX(180deg);z-index:1}
-.envelope-wrap.open .envelope-letter{transform:translateY(-75px);z-index:5}
-.envelope-wrap.open .envelope-seal{opacity:0;pointer-events:none;transition:opacity .25s}
-.gate-date{font:10px "Playfair Display",serif;letter-spacing:.22em;color:#a88758;margin-top:8px}
-.gate-inner .gate-kicker{margin-bottom:22px}
-@media(max-width:560px){.envelope-wrap{height:220px;width:min(88vw,340px)}.envelope-names{font-size:11px}}
-
-
-
-/* Mobile portrait: Myanmar Royal Heritage */
-.mobile-brand{display:none}
-@media(max-width:560px){
-  :root{--cream:#fff5e6;--paper:#fffaf1;--gold:#a87932;--gold2:#d6ad67;--ink:#6f211d;--muted:#895d4c;--line:#e6c98e}
-  body{background:#fff3e2;color:#70231f;background-image:radial-gradient(ellipse at top,#fffaf1 0%,#fff2df 72%,#f5e1c2 100%)}
-  .page{width:100%;max-width:100%;padding:0 12px 18px;overflow:hidden}
-  .mobile-brand{height:62px;display:flex;align-items:center;justify-content:center;gap:9px;color:#812923;font:italic 23px "Playfair Display",serif;border-bottom:1px solid #d9b878;position:relative;margin:0 -12px 12px;padding:0 48px;background:#fff8ed}
-  .brand-heart{font:32px Georgia,serif;color:#bd8a36}
-  .brand-title{font-family:"Noto Serif Myanmar",serif;font-size:17px;font-weight:700;letter-spacing:.01em;color:#812923;text-shadow:0 1px 0 #fff}
-  .lang{top:12px;right:10px;padding:6px 9px;font-size:11px;background:#fffaf1;border-color:#d8b978;color:#76231f}
-  .hero{min-height:0;padding:30px 15px 28px;border:1px solid #d9ad61;outline:1px solid #fff9;outline-offset:-6px;background:linear-gradient(180deg,#fffaf0 0%,#fff0d9 100%);box-shadow:0 5px 18px #8a4c2020}
-  .hero:before,.hero:after{font-size:32px;color:#bd8c42}
-  .hero:before{top:8px;left:9px}.hero:after{bottom:8px;right:9px}
-  .kicker{font-size:11px;color:#8b2b25;letter-spacing:.08em}
-  .monogram{font-size:22px;color:#8d3027;margin:9px 0}
-  .names{font-size:clamp(31px,9vw,43px);line-height:1.38;color:#812923;margin:8px 0}
-  .amp{font-size:27px;color:#b88637}
-  .orn{color:#b88637;font-size:20px;margin:8px}
-  .bouquet{font-size:34px;margin:0 auto 5px}
-  .intro{font-size:13px;line-height:1.9;margin:8px auto;color:#805a49}
-  .date{font-size:24px;color:#9a5a20;margin:13px 0 0}
-  .time{font-size:13px;color:#812923}
-  .btn{background:#842821;border:1px solid #d3a653;border-radius:24px;padding:9px 19px;font-size:12px;box-shadow:0 3px 8px #70231f20}
-  section,.extra-section{padding:34px 4px;text-align:center}
-  .section-title{font-size:24px;color:#812923}
-  .sub{font-size:12px;color:#895d4c}
-  .countdown{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:17px auto 8px;max-width:360px}
-  .unit{min-width:0;padding:10px 5px;background:linear-gradient(145deg,#fffaf1,#f9e7c9);border:1px solid #d9b36d;border-radius:12px;box-shadow:0 3px 8px #8c55201a}
-  .unit b{font-size:27px;color:#812923}
-  .unit small{font-size:9px;color:#9b6b34}
-  .quote{margin:0 -12px;padding:24px 18px;background:linear-gradient(135deg,#f3e1c5,#fff5e6);border-top:1px solid #dfbd7d;border-bottom:1px solid #dfbd7d}
-  .quote p{font-size:18px;color:#812923;margin:8px 0}
-  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:18px auto}
-  .card{padding:15px 8px;border:1px solid #d9b36d;border-radius:10px;background:#fffaf1;box-shadow:0 3px 8px #8c55201a}
-  .card .symbol{font-size:21px;color:#a87932}
-  .card h3{font-size:13px;color:#812923;margin:5px}
-  .card p{font-size:12px;color:#895d4c}
-  .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:17px auto}
-  .photo-slot{min-height:125px;padding:6px;border:1px solid #d6ad67;border-radius:10px;background:linear-gradient(145deg,#fffaf1,#f3e1c5)}
-  .photo-slot:before{font-size:27px}
-  .photo-slot span{font-size:10px;line-height:1.6}
-  .timeline{margin:18px auto 0}
-  .calendar-btn{border:1px solid #d5a653;background:#842821;color:#fff8ed;border-radius:24px;padding:10px 18px;font-size:12px}
-  footer{margin:0 -12px;padding:26px 12px;background:linear-gradient(135deg,#7d211f,#9b342b);color:#f8e6bf;border-top:3px solid #d6ad67}
-  footer strong{color:#fff0c9}
-  .envelope-wrap{width:min(88vw,340px);height:210px}
-  .envelope-back{background:linear-gradient(145deg,#f2dfbd,#fff6e6 48%,#e5c993);border-color:#c59a52}
-  .envelope-front{background:linear-gradient(145deg,#f6e8cb,#e8d0a2)}
-  .envelope-seal{background:radial-gradient(circle at 35% 28%,#bd8a3d,#842821 72%);border-color:#e9cf91}
-  .invite-gate{background:radial-gradient(circle at center,#fffaf1 0,#f7e8ce 72%,#e9d1a7 100%)}
-}
-@media(max-width:380px){
-  .mobile-brand{font-size:20px}
-  .names{font-size:30px}
-  .gallery-grid{grid-template-columns:1fr 1fr}
-  .photo-slot{min-height:130px}
-}
-
-
-/* Royal Myanmar invitation details: floral envelope + portrait hero */
-.hero-photo-placeholder{display:none}
-.envelope-wrap{background:radial-gradient(ellipse at center,#fff9ec 0%,#f0dfbd 100%);border:1px solid #caa15e;border-radius:8px;padding:0}
-.envelope-back{background:linear-gradient(145deg,#f7e8ca,#fff8e9 48%,#e6c991);border:1px solid #c59a52;box-shadow:inset 0 0 0 5px #fff6e7,inset 0 0 0 6px #d4b477}
-.envelope-front{background:linear-gradient(145deg,#f8edda 0%,#e7cf9f 100%);filter:drop-shadow(0 2px 2px #916b3520)}
-.envelope-flap{background:linear-gradient(180deg,#fff9eb,#e5c88f);border-bottom:1px solid #c59a52}
-.envelope-blooms{position:absolute;z-index:5;bottom:8px;color:#a87b36;font:25px Georgia,serif;line-height:1;text-shadow:0 1px #fff4;pointer-events:none}
-.envelope-blooms span{display:block;color:#f3e5c9;font-size:20px;margin:2px 0}
-.envelope-blooms-left{left:8px;transform:rotate(-24deg)}
-.envelope-blooms-right{right:8px;transform:rotate(24deg)}
-.envelope-seal{background:radial-gradient(circle at 35% 28%,#e0bd72 0%,#b78335 48%,#842821 100%);border:3px double #f4dfae;box-shadow:0 4px 12px #70451f66,inset 0 0 0 3px #c99b4e}
-.envelope-seal:before{content:"✿";position:absolute;inset:0;display:grid;place-items:center;color:#fff1d1;font:26px Georgia,serif;text-shadow:0 1px 2px #7b4b1d}
-.envelope-seal{font-size:0}
-@media(max-width:560px){
- .hero{display:grid;grid-template-columns:1fr;gap:12px;min-height:0;padding:18px 13px 22px;background:linear-gradient(180deg,#fff9ec,#f7e7ca);border:1px solid #cda45f;outline:1px solid #fff9;box-shadow:0 8px 22px #8a4c2022}
- .hero-photo-placeholder{display:flex;position:relative;min-height:245px;width:100%;align-items:flex-end;justify-content:center;flex-direction:column;gap:5px;padding:18px 14px;border:1px solid #cba15d;border-radius:48% 48% 12px 12px / 32% 32% 12px 12px;background:radial-gradient(ellipse at 50% 30%,#fff8e8 0%,#ecd8b2 55%,#b88b4d 100%);box-shadow:inset 0 0 0 5px #fff8e8,inset 0 0 0 7px #d2ad6b;overflow:hidden;color:#7d2922;text-align:center}
- .hero-photo-placeholder:before{content:"";position:absolute;inset:14px;border:1px solid #fff2d4;border-radius:48% 48% 8px 8px / 32% 32% 8px 8px;background:linear-gradient(180deg,#fff7e8aa 0%,#ead3aa66 100%)}
- .hero-photo-placeholder:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-45px;height:125px;border-radius:50% 50% 0 0;background:linear-gradient(180deg,#a77a42aa,#6d2825cc);border-top:2px solid #e8c77f}
- .hero-photo-placeholder strong,.hero-photo-placeholder small,.photo-flower{position:relative;z-index:1}
- .hero-photo-placeholder strong{font:italic 24px "Playfair Display",serif;color:#812923;text-shadow:0 1px #fff}
- .hero-photo-placeholder small{font:9px "Playfair Display",serif;letter-spacing:.2em;color:#875b30}
- .photo-flower{font:30px Georgia,serif;color:#fff2d2;text-shadow:0 2px 5px #875b30}
- .hero-copy{text-align:center;position:relative;z-index:1}
- .hero:before{top:8px;left:8px}.hero:after{bottom:8px;right:8px}
- .names{font-size:clamp(30px,8.5vw,40px)}
- .envelope-wrap{width:min(88vw,350px);height:224px;margin-bottom:24px;border-radius:9px}
- .envelope-back{inset:16px 0 0}
- .envelope-front{inset:16px 0 0}
- .envelope-flap{top:16px}
- .envelope-blooms{bottom:5px;font-size:23px}
- .envelope-seal{width:72px;height:72px}
- .gate-kicker{color:#8a2924}
- .gate-date{color:#8a2924}
- .invite-gate{background:radial-gradient(circle at center,#fffaf0 0%,#f6e7cb 70%,#e5c993 100%)}
-}
-
-.bouquet-art{width:min(210px,62vw);height:auto;margin:2px auto 9px;filter:drop-shadow(0 5px 5px #9d794722)}
-.bouquet-art svg{display:block;width:100%;height:auto;overflow:visible}
-@media(max-width:560px){.bouquet-art{width:min(185px,58vw);margin:0 auto 6px}}
-
-/* Reference design recreation: ivory floral invitation, portrait layout */
-:root{--cream:#fff1dc;--paper:#fff8eb;--gold:#c18b37;--gold2:#e5bd70;--ink:#76211e;--muted:#8d5949;--line:#e6c58a}
-body{background:#fff1dc;color:#76211e;background-image:radial-gradient(ellipse at 50% 5%,#fffdf5 0,#fff2df 62%,#f1d9b6 100%)}
-.page{max-width:760px;padding:12px 16px 20px}
-.mobile-brand{display:flex!important;align-items:center;justify-content:center;gap:8px;margin:0 -16px 10px;padding:12px 42px 10px;height:auto;min-height:58px;background:transparent;border:0;color:#76211e}
-.brand-heart{color:#c28b36}.brand-title{font-size:clamp(16px,4vw,22px);font-weight:700;color:#76211e}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:10px;min-height:0;padding:22px 14px 20px;border:1px solid #d5a34e;outline:1px solid #fff9;outline-offset:-7px;border-radius:4px;overflow:hidden;background:linear-gradient(180deg,#fff8e9,#f7e5c8);box-shadow:0 8px 22px #8c56221c}
-.hero:before,.hero:after{content:"✿  ❀  ✿";font-family:Georgia,serif;font-size:25px;letter-spacing:3px;color:#d6ad69;opacity:.9;text-shadow:0 1px #fff;position:absolute;pointer-events:none}
-.hero:before{top:7px;left:8px;transform:none}.hero:after{right:8px;bottom:7px;transform:none}
-.hero-photo-placeholder{display:flex;min-height:340px;width:100%;align-items:center;justify-content:center;flex-direction:column;gap:8px;padding:18px 10px;border:1px solid #d0a257;border-radius:48% 48% 9px 9px/35% 35% 9px 9px;background:radial-gradient(ellipse at 50% 28%,#fffaf0 0%,#eed9b5 60%,#d1ad70 100%);box-shadow:inset 0 0 0 5px #fff8e8,inset 0 0 0 7px #d2ad6b;color:#7d2922;text-align:center;position:relative;overflow:hidden}
-.hero-photo-placeholder:before{content:"";position:absolute;inset:13px;border:1px solid #fff0cc;border-radius:inherit;background:linear-gradient(180deg,#fff8e8aa,#d9b77b33)}
-.hero-photo-placeholder:after{content:"";position:absolute;left:-12%;right:-12%;bottom:-40px;height:100px;border-radius:50% 50% 0 0;background:linear-gradient(180deg,#c9a66b88,#7a2a25cc);border-top:2px solid #e8c77f}
-.hero-photo-placeholder strong,.hero-photo-placeholder small,.photo-flower{position:relative;z-index:1}
-.hero-photo-placeholder strong{font:italic 20px "Playfair Display",serif;color:#812923}
-.hero-photo-placeholder small{font:8px "Playfair Display",serif;letter-spacing:.12em;color:#875b30}
-.photo-flower{font:28px Georgia,serif;color:#fff5d9;text-shadow:0 2px 5px #875b30}
-.hero-copy{text-align:center;position:relative;z-index:1;min-width:0}
-.names{font-size:clamp(25px,6vw,39px);line-height:1.45;color:#76211e;margin:8px 0}
-.amp{font-size:24px;color:#b77e2e}.hero-copy>.orn{margin:5px 0;color:#c18b37}
-.bouquet-art{display:none!important}
-.intro{font-size:11px;line-height:1.8;margin:8px auto;color:#805a49}
-.date{font-size:clamp(17px,4vw,24px);color:#76211e;margin:10px 0 0;letter-spacing:.04em}
-.time{font-size:12px;color:#76211e}
-.btn{background:#812923;border:1px solid #d4a653;border-radius:24px;padding:8px 13px;font-size:10px}
-.showcase-envelope{height:175px;max-width:650px;margin:-2px auto 12px;position:relative;overflow:hidden;border:1px solid #d3a85e;border-radius:5px;background:linear-gradient(145deg,#f8e9c9,#fff8e8 48%,#e8d2a8);box-shadow:inset 0 0 0 6px #fff7e7,0 7px 18px #8a54251c;clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
-.showcase-envelope:before,.showcase-envelope:after{content:"";position:absolute;inset:0;pointer-events:none}
-.showcase-envelope:before{background:linear-gradient(35deg,#e8d1a6 0%,#fff6e4 49%,transparent 50%);clip-path:polygon(0 100%,0 0,50% 63%)}
-.showcase-envelope:after{background:linear-gradient(-35deg,#e8d1a6 0%,#fff6e4 49%,transparent 50%);clip-path:polygon(100% 100%,100% 0,50% 63%)}
-.showcase-envelope-flap{position:absolute;inset:0 0 auto;height:70%;background:linear-gradient(180deg,#fff8e8,#e7ce9f);clip-path:polygon(0 0,100% 0,50% 100%);border-bottom:1px solid #c99e57}
-.showcase-envelope-seal{position:absolute;z-index:2;left:50%;top:65%;transform:translate(-50%,-50%);width:70px;height:70px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 35% 28%,#bd8a3d,#842821 72%);border:3px double #f3dca8;box-shadow:inset 0 0 0 4px #a56b31;color:#fff0c9;font-size:30px}
-#countSection{padding:20px 4px 25px}
-#countSection .section-title{font-family:"Noto Serif Myanmar",serif;font-size:20px;color:#76211e}
-#countSection .sub{font-size:11px}
-.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px auto 0}
-.unit{min-width:0;padding:8px 3px;background:linear-gradient(145deg,#fffaf1,#f8e7ca);border:1px solid #d9ae62;border-radius:8px;box-shadow:0 3px 8px #8c55201a}
-.unit b{font-size:clamp(19px,5vw,28px);color:#76211e}.unit small{font-size:8px;color:#8e5b32}
-.quote{margin:0 -16px;padding:18px;background:linear-gradient(135deg,#f3e1c5,#fff5e6);border-block:1px solid #dfbd7d}
-.cards{gap:8px}.card{border:1px solid #d9b36d;border-radius:9px;background:#fffaf1;box-shadow:0 3px 8px #8c55201a}
-.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
-.photo-slot{min-height:125px;border:2px solid #d4a653;border-radius:13px;background:linear-gradient(145deg,#fffaf1,#e8d5b4);box-shadow:inset 0 0 0 3px #fff8e8}
-.photo-slot:before{color:#bd9654;font-size:28px}
-.timeline{border-color:#d9ae62}.timeline-item:before{background:#a12d27;box-shadow:0 0 0 4px #f3dfbd}
-.calendar-btn{border:1px solid #d5a653;background:#842821;color:#fff8ed;border-radius:24px;padding:10px 18px;font-size:12px}
-footer{margin:0 -16px -20px;padding:30px 14px;background:linear-gradient(135deg,#721d1d,#982f27);color:#f8e6bf;border-top:4px solid #d6ad67}
-footer strong{color:#fff0c9}
-.orn{color:#c18b37}.orn:before,.orn:after{color:#c18b37}
-@media(max-width:560px){
- .page{padding:8px 10px 18px}
- .mobile-brand{margin:0 -10px 8px}
- .hero{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:7px;padding:22px 8px 18px}
- .hero-photo-placeholder{min-height:260px;padding:10px 5px}
- .hero-photo-placeholder strong{font-size:16px}
- .photo-flower{font-size:23px}
- .names{font-size:clamp(21px,6.4vw,30px);line-height:1.55}
- .amp{font-size:19px}
- .intro{font-size:10px}
- .date{font-size:17px}
- .time{font-size:10px}
- .hero-copy .btn{padding:7px 9px;font-size:9px}
- .showcase-envelope{height:145px;margin:0 auto 5px}
- .showcase-envelope-seal{width:58px;height:58px;font-size:25px}
- #countSection{padding:17px 2px 22px}
- #countSection .section-title{font-size:17px}
- .countdown{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
- .unit{padding:7px 1px;border-radius:7px}
- .unit b{font-size:20px}
- .unit small{font-size:7px;letter-spacing:.04em}
- .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
- .photo-slot{min-height:95px;padding:4px;border-radius:9px}
- .photo-slot span{font-size:8px}
- .quote{margin:0 -10px}
- footer{margin:0 -10px -18px}
-}
-@media(max-width:360px){
- .hero{grid-template-columns:.95fr 1.05fr}
- .hero-photo-placeholder{min-height:230px}
- .names{font-size:20px}
- .unit b{font-size:18px}
-}
-
-
-/* Natural rose-and-greenery corner ornaments based on the supplied invitation reference */
-.page{position:relative;isolation:isolate;overflow:hidden}
-.floral-decor{position:absolute;z-index:5;width:clamp(105px,30vw,205px);height:auto;pointer-events:none;opacity:.98;filter:drop-shadow(0 3px 4px #68451b24)}
-.floral-decor svg{display:block;width:100%;height:auto}
-.floral-top-left{top:0;left:0;transform:translate(-10%,-8%) rotate(-7deg);transform-origin:top left}
-.floral-top-right{top:0;right:0;transform:translate(10%,-8%) scaleX(-1) rotate(-7deg);transform-origin:top right}
-.floral-bottom-left{top:1110px;left:0;transform:translate(-13%,0) rotate(7deg)}
-.floral-bottom-right{top:1110px;right:0;transform:translate(13%,0) scaleX(-1) rotate(7deg)}
-@media(max-width:560px){
- .floral-decor{width:clamp(100px,32vw,145px)}
- .floral-top-left,.floral-top-right{opacity:.94}
- .floral-bottom-left,.floral-bottom-right{top:1080px}
-}
-@media(max-width:390px){.floral-bottom-left,.floral-bottom-right{top:1120px}}
-
-
-/* Floral framing beside event details, matching the invitation artwork */
-#details{position:relative;isolation:isolate;overflow:visible;padding-left:clamp(46px,13vw,100px);padding-right:clamp(46px,13vw,100px)}
-.details-flower{position:absolute;z-index:-1;top:44%;width:clamp(76px,18vw,135px);pointer-events:none;opacity:.96;filter:drop-shadow(0 3px 5px #75502b22)}
-.details-flower svg{display:block;width:100%;height:auto}
-.details-flower-left{left:-8px;transform:rotate(-12deg)}
-.details-flower-right{right:-8px;transform:scaleX(-1) rotate(-12deg)}
-@media(max-width:560px){#details{padding-left:38px;padding-right:38px}.details-flower{width:clamp(65px,19vw,88px);top:42%}.details-flower-left{left:-4px}.details-flower-right{right:-4px}}
-
-
-/* User requested a clean design with all flower decorations removed */
-.floral-decor,.details-flower,.bouquet-art,.photo-flower,
-.letter-flower,.envelope-blooms,.scroll-flower{display:none!important}
-.hero:before,.hero:after{content:none!important;display:none!important}
-
+:root{--ivory:#fbf4e8;--paper:#fffaf1;--cream:#f3e6d0;--gold:#bd914c;--gold2:#e2c78e;--maroon:#76251f;--ink:#573b2b;--muted:#8b7560;--line:#d8bd88;--shadow:0 18px 50px #67421c18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Noto Serif Myanmar",serif;line-height:1.8}body.locked{overflow:hidden}button{font:inherit}.envelope-screen{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse at center,#fffaf1,#f0dfc1);display:grid;place-items:center;padding:22px;transition:opacity .9s,visibility .9s}.envelope-screen.hide{opacity:0;visibility:hidden;pointer-events:none}.envelope-card{text-align:center;width:min(100%,440px)}.eyebrow{font:11px "Playfair Display",serif;letter-spacing:.28em;color:#9b7540}.envelope{width:min(88vw,350px);height:235px;margin:25px auto 24px;position:relative;perspective:1000px;filter:drop-shadow(0 15px 20px #704b242b);cursor:pointer}.env-back{position:absolute;inset:18px 0 0;background:linear-gradient(145deg,#f7e8c9,#fff9eb 48%,#e8d1a5);border:1px solid var(--gold);border-radius:5px}.env-letter{position:absolute;z-index:2;left:8%;right:8%;top:22px;height:170px;background:#fffaf0;border:1px solid #ddc99f;display:grid;place-content:center;color:var(--maroon);transition:transform .8s ease}.env-letter small{font:11px "Playfair Display",serif;letter-spacing:.16em;color:#a17a43}.env-letter strong{font-size:18px}.env-front{position:absolute;inset:18px 0 0;z-index:3;background:linear-gradient(145deg,#f7e9ce,#e8d2a8);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}.env-front:before,.env-front:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#e3c99a,#fff5e1 50%,transparent 51%)}.env-front:before{clip-path:polygon(0 100%,0 0,50% 58%)}.env-front:after{background:linear-gradient(-35deg,#e3c99a,#fff5e1 50%,transparent 51%);clip-path:polygon(100% 100%,100% 0,50% 58%)}.env-flap{position:absolute;z-index:5;left:0;right:0;top:18px;height:58%;background:linear-gradient(#fff8e9,#e5c993);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}.env-seal{position:absolute;z-index:7;left:50%;top:60%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;border:3px double #f4dfad;background:radial-gradient(circle at 30% 25%,#c89449,#76251f 78%);color:#fff3d5;font-size:25px;box-shadow:inset 0 0 0 4px #a87637;cursor:pointer;touch-action:manipulation}.envelope.open .env-flap{transform:rotateX(180deg);z-index:1}.envelope.open .env-letter{transform:translateY(-72px);z-index:6}.envelope.open .env-seal{opacity:0;pointer-events:none}.open-label{font:12px "Playfair Display",serif;letter-spacing:.22em;color:var(--maroon)}.site{max-width:760px;margin:auto;background:var(--paper);min-height:100vh;box-shadow:var(--shadow);position:relative;overflow:hidden}.floral-top{height:220px;position:absolute;inset:0 0 auto;pointer-events:none;background-image:url("https://images.unsplash.com/photo-1774720437773-d910b4512a9e?auto=format&fit=crop&fm=jpg&q=85&w=1400");background-size:cover;background-position:center 44%;mask-image:linear-gradient(#000 0%,#000 42%,transparent 100%);opacity:.24}.top-rule{position:relative;text-align:center;padding:44px 20px 18px}.top-rule .heart{font-size:30px;color:var(--gold)}.top-rule h2{font-size:19px;color:var(--maroon);font-weight:700;margin:4px auto 0}.ornament{color:var(--gold);letter-spacing:.3em;font-size:22px;text-align:center;line-height:1.4}.hero{position:relative;padding:12px 24px 34px;text-align:center}.hero-kicker{color:#9c7845;font-size:12px;letter-spacing:.12em}.hero h1{color:var(--maroon);font-size:clamp(25px,6vw,38px);line-height:1.8;margin:10px 0 2px}.and{font:italic 22px "Playfair Display",serif;color:var(--gold)}.hero-sub{color:var(--muted);font-size:13px;margin:8px 0 18px}.hero-flower{width:min(82%,410px);height:250px;object-fit:cover;object-position:center 48%;border:7px solid #fff9ee;outline:1px solid var(--line);border-radius:180px 180px 12px 12px;box-shadow:0 12px 32px #62431f20}.date-panel{margin:26px auto 0;padding:17px 14px;max-width:460px;border-top:1px solid var(--gold2);border-bottom:1px solid var(--gold2);color:var(--maroon)}.date-panel .date{font:600 22px "Playfair Display",serif;letter-spacing:.08em}.date-panel .time{font-size:14px;margin-top:5px}.countdown{padding:30px 18px 34px;text-align:center;background:linear-gradient(180deg,#f8eedc,#fff9ef)}.section-title{color:var(--maroon);font-size:20px;text-align:center;margin:0 0 7px}.section-sub{text-align:center;color:var(--muted);font-size:12px;margin:0 0 22px}.count-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;max-width:510px;margin:auto}.count{background:#fffaf1;border:1px solid var(--gold);outline:1px solid #ead8b6;outline-offset:3px;border-radius:8px;padding:11px 3px;color:var(--maroon)}.count b{display:block;font:600 clamp(22px,5vw,30px) "Playfair Display",serif}.count span{font-size:10px;color:var(--muted)}section.content{padding:38px 22px}.divider-orn{margin:0 auto 22px;width:180px;height:18px;position:relative;text-align:center;color:var(--gold)}.divider-orn:before,.divider-orn:after{content:"";position:absolute;top:50%;width:62px;border-top:1px solid var(--gold);left:0}.divider-orn:after{left:auto;right:0}.detail-card{max-width:510px;margin:auto;padding:24px 22px;border:1px solid var(--line);outline:1px solid #ead9b9;outline-offset:5px;background:#fffaf1;text-align:center;border-radius:5px}.detail-row{padding:10px 0;border-bottom:1px solid #eee2cd}.detail-row:last-child{border:0}.detail-row small{display:block;color:#a17d49;font-size:11px}.detail-row strong{display:block;color:var(--maroon);font-size:16px}.detail-icon{color:var(--gold);font-size:21px}.map-link,.calendar-btn{display:inline-block;margin-top:18px;padding:10px 22px;border:1px solid var(--gold);color:var(--maroon);text-decoration:none;background:#fff8e9;border-radius:30px;font-size:12px}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:570px;margin:auto}.gallery figure{margin:0;background:#fff;border:1px solid var(--line);padding:6px;box-shadow:0 7px 18px #67421c14}.gallery img{display:block;width:100%;height:180px;object-fit:cover}.gallery figcaption{text-align:center;color:var(--muted);font-size:11px;padding:6px 0 2px}.timeline{max-width:480px;margin:auto;border-left:1px solid var(--gold);padding-left:22px}.timeline-item{position:relative;margin:0 0 22px}.timeline-item:before{content:"";position:absolute;width:10px;height:10px;background:var(--gold);border:3px solid #f8eedc;border-radius:50%;left:-29px;top:7px}.timeline-item b{font:16px "Playfair Display",serif;color:var(--maroon)}.timeline-item p{margin:3px 0 0;font-size:13px;color:var(--muted)}.closing{position:relative;padding:48px 22px 60px;text-align:center;color:#fff4df;background:linear-gradient(145deg,#76251f,#4f1716)}.closing:before{content:"";position:absolute;inset:8px;border:1px solid #d9b56f;pointer-events:none}.closing h2{font-size:22px;margin:5px 0;color:#fff2d7}.closing p{font-size:12px;color:#f0dcb7}.closing .names{font-size:17px;color:#fff4df}.footer{padding:16px;text-align:center;background:#f1e4ce;color:#8c7049;font-size:10px}.lang-btn{position:fixed;right:12px;top:12px;z-index:20;border:1px solid var(--gold);background:#fffaf0;color:var(--maroon);border-radius:25px;padding:7px 12px;font-size:11px}.music-note{font-size:11px;color:#9b7b4b;margin-top:10px}.fade{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.fade.visible{opacity:1;transform:none}@media(min-width:700px){.hero{padding-top:28px}.hero-flower{height:320px}.gallery img{height:240px}}@media(max-width:380px){.count-grid{gap:6px}.count{padding:9px 1px}.count span{font-size:9px}.gallery img{height:145px}}
 </style>
 </head>
-<body class="gate-active">
-<div class="invite-gate" id="inviteGate" role="dialog" aria-label="Wedding invitation envelope">
-  <div class="gate-inner">
-    <div class="gate-kicker">YOU ARE CORDIALLY INVITED</div>
-    <div class="envelope-wrap" id="envelope" aria-label="Sealed wedding invitation envelope">
-      <div class="envelope-letter">
-        <span class="letter-flower">❦</span>
-        <span class="letter-title">Khant &amp; Enn Gyin</span>
-        <span class="letter-small">WEDDING INVITATION</span>
-        <span class="letter-date">3 MARCH 2027</span>
-      </div>
-      <div class="envelope-back"></div>
-      <div class="envelope-blooms envelope-blooms-left" aria-hidden="true">✿<span>❀</span>✽</div>
-      <div class="envelope-blooms envelope-blooms-right" aria-hidden="true">✽<span>❀</span>✿</div>
-      <div class="envelope-front">
-        <div class="envelope-names">ခန့်ထက်အောင် <span>&amp;</span> အင်ကြင်းမေသူ</div>
-        <div class="envelope-ornament">✧</div>
-      </div>
-      <div class="envelope-flap"></div>
-      <button class="envelope-seal" id="openInvitation" type="button" aria-label="Open wedding invitation">OPEN HERE</button>
+<body class="locked">
+<button class="lang-btn" id="langBtn" type="button">EN</button>
+<div class="envelope-screen" id="envelopeScreen">
+  <div class="envelope-card">
+    <div class="eyebrow">WITH LOVE & BLESSINGS</div>
+    <div class="envelope" id="envelope">
+      <div class="env-back"></div>
+      <div class="env-letter"><small>WEDDING INVITATION</small><strong>မင်္ဂလာဧည့်ခံ ဖိတ်ကြားလွှာ</strong><small>3 MARCH 2027</small></div>
+      <div class="env-front"></div><div class="env-flap"></div>
+      <button class="env-seal" id="openBtn" type="button" aria-label="Open invitation">♡</button>
     </div>
-    <div class="gate-date">WITH LOVE · 2027</div>
+    <div class="open-label">OPEN HERE</div>
+    <div class="music-note">ဖိတ်စာဖွင့်လိုက်သည်နှင့် နောက်ခံတေးဂီတ စတင်ပါမည်</div>
   </div>
 </div>
-<main class="page">
-<div class="floral-decor floral-top-left" aria-hidden="true"><svg viewBox="0 0 190 190" xmlns="http://www.w3.org/2000/svg">
-<defs><radialGradient id="petalCream"><stop stop-color="#fffdf2"/><stop offset=".68" stop-color="#f7e5c9"/><stop offset="1" stop-color="#d8b987"/></radialGradient><radialGradient id="petalPink"><stop stop-color="#fff0e9"/><stop offset=".7" stop-color="#e6a5a5"/><stop offset="1" stop-color="#bd6f79"/></radialGradient><linearGradient id="leafGreen" x2="1" y2="1"><stop stop-color="#9ca47a"/><stop offset="1" stop-color="#435c43"/></linearGradient></defs>
-<g fill="none" stroke="#64764f" stroke-width="3" stroke-linecap="round"><path d="M8 174Q54 123 73 71M43 155Q103 127 143 45M18 128Q75 105 103 19"/></g>
-<g fill="url(#leafGreen)" stroke="#e7dfc5" stroke-width="1"><path d="M45 137Q8 133 8 105Q39 104 45 137Z"/><path d="M67 111Q31 91 41 66Q69 77 67 111Z"/><path d="M88 96Q112 58 140 66Q125 94 88 96Z"/><path d="M113 75Q113 38 139 27Q148 58 113 75Z"/><path d="M29 158Q50 126 76 139Q59 163 29 158Z"/><path d="M131 48Q150 13 177 21Q163 49 131 48Z"/></g>
-<g transform="translate(73 71)"><g fill="url(#petalPink)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g transform="translate(143 45) scale(.76)"><g fill="url(#petalCream)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g transform="translate(28 129) scale(.55)"><g fill="url(#petalCream)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g fill="#fffaf0" stroke="#d8c69e" stroke-width="1"><circle cx="105" cy="29" r="3"/><circle cx="118" cy="19" r="2.5"/><circle cx="95" cy="15" r="2.5"/><circle cx="157" cy="91" r="3"/><circle cx="168" cy="101" r="2.5"/><circle cx="150" cy="108" r="2.5"/></g></svg></div><div class="floral-decor floral-top-right" aria-hidden="true"><svg viewBox="0 0 190 190" xmlns="http://www.w3.org/2000/svg">
-<defs><radialGradient id="petalCream"><stop stop-color="#fffdf2"/><stop offset=".68" stop-color="#f7e5c9"/><stop offset="1" stop-color="#d8b987"/></radialGradient><radialGradient id="petalPink"><stop stop-color="#fff0e9"/><stop offset=".7" stop-color="#e6a5a5"/><stop offset="1" stop-color="#bd6f79"/></radialGradient><linearGradient id="leafGreen" x2="1" y2="1"><stop stop-color="#9ca47a"/><stop offset="1" stop-color="#435c43"/></linearGradient></defs>
-<g fill="none" stroke="#64764f" stroke-width="3" stroke-linecap="round"><path d="M8 174Q54 123 73 71M43 155Q103 127 143 45M18 128Q75 105 103 19"/></g>
-<g fill="url(#leafGreen)" stroke="#e7dfc5" stroke-width="1"><path d="M45 137Q8 133 8 105Q39 104 45 137Z"/><path d="M67 111Q31 91 41 66Q69 77 67 111Z"/><path d="M88 96Q112 58 140 66Q125 94 88 96Z"/><path d="M113 75Q113 38 139 27Q148 58 113 75Z"/><path d="M29 158Q50 126 76 139Q59 163 29 158Z"/><path d="M131 48Q150 13 177 21Q163 49 131 48Z"/></g>
-<g transform="translate(73 71)"><g fill="url(#petalPink)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g transform="translate(143 45) scale(.76)"><g fill="url(#petalCream)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g transform="translate(28 129) scale(.55)"><g fill="url(#petalCream)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g fill="#fffaf0" stroke="#d8c69e" stroke-width="1"><circle cx="105" cy="29" r="3"/><circle cx="118" cy="19" r="2.5"/><circle cx="95" cy="15" r="2.5"/><circle cx="157" cy="91" r="3"/><circle cx="168" cy="101" r="2.5"/><circle cx="150" cy="108" r="2.5"/></g></svg></div><div class="floral-decor floral-bottom-left" aria-hidden="true"><svg viewBox="0 0 190 190" xmlns="http://www.w3.org/2000/svg">
-<defs><radialGradient id="petalCream"><stop stop-color="#fffdf2"/><stop offset=".68" stop-color="#f7e5c9"/><stop offset="1" stop-color="#d8b987"/></radialGradient><radialGradient id="petalPink"><stop stop-color="#fff0e9"/><stop offset=".7" stop-color="#e6a5a5"/><stop offset="1" stop-color="#bd6f79"/></radialGradient><linearGradient id="leafGreen" x2="1" y2="1"><stop stop-color="#9ca47a"/><stop offset="1" stop-color="#435c43"/></linearGradient></defs>
-<g fill="none" stroke="#64764f" stroke-width="3" stroke-linecap="round"><path d="M8 174Q54 123 73 71M43 155Q103 127 143 45M18 128Q75 105 103 19"/></g>
-<g fill="url(#leafGreen)" stroke="#e7dfc5" stroke-width="1"><path d="M45 137Q8 133 8 105Q39 104 45 137Z"/><path d="M67 111Q31 91 41 66Q69 77 67 111Z"/><path d="M88 96Q112 58 140 66Q125 94 88 96Z"/><path d="M113 75Q113 38 139 27Q148 58 113 75Z"/><path d="M29 158Q50 126 76 139Q59 163 29 158Z"/><path d="M131 48Q150 13 177 21Q163 49 131 48Z"/></g>
-<g transform="translate(73 71)"><g fill="url(#petalPink)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g transform="translate(143 45) scale(.76)"><g fill="url(#petalCream)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g transform="translate(28 129) scale(.55)"><g fill="url(#petalCream)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g fill="#fffaf0" stroke="#d8c69e" stroke-width="1"><circle cx="105" cy="29" r="3"/><circle cx="118" cy="19" r="2.5"/><circle cx="95" cy="15" r="2.5"/><circle cx="157" cy="91" r="3"/><circle cx="168" cy="101" r="2.5"/><circle cx="150" cy="108" r="2.5"/></g></svg></div><div class="floral-decor floral-bottom-right" aria-hidden="true"><svg viewBox="0 0 190 190" xmlns="http://www.w3.org/2000/svg">
-<defs><radialGradient id="petalCream"><stop stop-color="#fffdf2"/><stop offset=".68" stop-color="#f7e5c9"/><stop offset="1" stop-color="#d8b987"/></radialGradient><radialGradient id="petalPink"><stop stop-color="#fff0e9"/><stop offset=".7" stop-color="#e6a5a5"/><stop offset="1" stop-color="#bd6f79"/></radialGradient><linearGradient id="leafGreen" x2="1" y2="1"><stop stop-color="#9ca47a"/><stop offset="1" stop-color="#435c43"/></linearGradient></defs>
-<g fill="none" stroke="#64764f" stroke-width="3" stroke-linecap="round"><path d="M8 174Q54 123 73 71M43 155Q103 127 143 45M18 128Q75 105 103 19"/></g>
-<g fill="url(#leafGreen)" stroke="#e7dfc5" stroke-width="1"><path d="M45 137Q8 133 8 105Q39 104 45 137Z"/><path d="M67 111Q31 91 41 66Q69 77 67 111Z"/><path d="M88 96Q112 58 140 66Q125 94 88 96Z"/><path d="M113 75Q113 38 139 27Q148 58 113 75Z"/><path d="M29 158Q50 126 76 139Q59 163 29 158Z"/><path d="M131 48Q150 13 177 21Q163 49 131 48Z"/></g>
-<g transform="translate(73 71)"><g fill="url(#petalPink)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g transform="translate(143 45) scale(.76)"><g fill="url(#petalCream)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g transform="translate(28 129) scale(.55)"><g fill="url(#petalCream)"><ellipse cy="-14" rx="12" ry="21"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-14" rx="12" ry="21" transform="rotate(300)"/></g><circle r="8" fill="#d6b16c"/></g>
-<g fill="#fffaf0" stroke="#d8c69e" stroke-width="1"><circle cx="105" cy="29" r="3"/><circle cx="118" cy="19" r="2.5"/><circle cx="95" cy="15" r="2.5"/><circle cx="157" cy="91" r="3"/><circle cx="168" cy="101" r="2.5"/><circle cx="150" cy="108" r="2.5"/></g></svg></div><div class="mobile-brand"><span class="brand-heart">♡</span><span class="brand-title">မင်္ဂလာဧည့်ခံ ဖိတ်ကြားလွှာ</span></div>
-<header class="hero">
-<div class="hero-photo-placeholder" aria-label="Couple photo placeholder"><span class="photo-flower">✿</span><strong>Khant &amp; Enn Gyin</strong><small>OUR WEDDING PORTRAIT</small><span class="photo-flower">❀</span></div>
-<div class="hero-copy">
-
-<h1 class="names"><span id="groom">ခန့်ထက်အောင်</span><br><span class="amp">&amp;</span><br><span id="bride">အင်ကြင်းမေသူ</span></h1>
-<div class="orn">❦</div>
-<div class="bouquet-art" role="img" aria-label="Elegant blush and ivory wedding flower bouquet">
-<svg viewBox="0 0 240 170" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="wrap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7e8cc"/><stop offset="1" stop-color="#c99d5b"/></linearGradient>
-    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#82906b"/><stop offset="1" stop-color="#465b48"/></linearGradient>
-    <radialGradient id="ivory"><stop stop-color="#fffdf4"/><stop offset=".72" stop-color="#f3dfc1"/><stop offset="1" stop-color="#d9b985"/></radialGradient>
-    <radialGradient id="blush"><stop stop-color="#fff0e9"/><stop offset=".7" stop-color="#d99aa0"/><stop offset="1" stop-color="#a85d69"/></radialGradient>
-    <radialGradient id="rose"><stop stop-color="#fff1e7"/><stop offset=".72" stop-color="#c9787b"/><stop offset="1" stop-color="#934c55"/></radialGradient>
-  </defs>
-  <g fill="none" stroke="#647457" stroke-width="2" stroke-linecap="round">
-    <path d="M119 151Q91 102 54 65M120 151Q120 92 116 42M121 151Q151 102 187 64M118 151Q78 119 35 105M122 151Q164 119 207 103"/>
-  </g>
-  <g fill="url(#leaf)" stroke="#f8f0df" stroke-width=".7">
-    <path d="M76 112Q36 92 42 63Q75 69 76 112Z"/><path d="M91 126Q48 124 38 99Q72 88 91 126Z"/>
-    <path d="M151 116Q194 83 198 57Q164 64 151 116Z"/><path d="M143 130Q185 132 204 105Q173 91 143 130Z"/>
-    <path d="M107 91Q79 59 89 35Q117 49 107 91Z"/><path d="M133 94Q160 60 151 35Q126 51 133 94Z"/>
-    <path d="M62 91Q26 79 24 54Q52 56 62 91Z"/>
-  </g>
-  <g transform="translate(54 53)">
-    <g fill="url(#blush)"><ellipse cy="-12" rx="9" ry="15"/><ellipse cy="-12" rx="9" ry="15" transform="rotate(72)"/><ellipse cy="-12" rx="9" ry="15" transform="rotate(144)"/><ellipse cy="-12" rx="9" ry="15" transform="rotate(216)"/><ellipse cy="-12" rx="9" ry="15" transform="rotate(288)"/></g><circle r="5" fill="#c59a53"/>
-  </g>
-  <g transform="translate(116 38)">
-    <g fill="url(#ivory)"><ellipse cy="-12" rx="10" ry="16"/><ellipse cy="-12" rx="10" ry="16" transform="rotate(60)"/><ellipse cy="-12" rx="10" ry="16" transform="rotate(120)"/><ellipse cy="-12" rx="10" ry="16" transform="rotate(180)"/><ellipse cy="-12" rx="10" ry="16" transform="rotate(240)"/><ellipse cy="-12" rx="10" ry="16" transform="rotate(300)"/></g><circle r="5" fill="#c59a53"/>
-  </g>
-  <g transform="translate(185 56)">
-    <g fill="url(#rose)"><ellipse cy="-11" rx="9" ry="14"/><ellipse cy="-11" rx="9" ry="14" transform="rotate(72)"/><ellipse cy="-11" rx="9" ry="14" transform="rotate(144)"/><ellipse cy="-11" rx="9" ry="14" transform="rotate(216)"/><ellipse cy="-11" rx="9" ry="14" transform="rotate(288)"/></g><circle r="4.5" fill="#d6b16e"/>
-  </g>
-  <g transform="translate(84 83) scale(.72)">
-    <g fill="url(#ivory)"><ellipse cy="-10" rx="9" ry="14"/><ellipse cy="-10" rx="9" ry="14" transform="rotate(72)"/><ellipse cy="-10" rx="9" ry="14" transform="rotate(144)"/><ellipse cy="-10" rx="9" ry="14" transform="rotate(216)"/><ellipse cy="-10" rx="9" ry="14" transform="rotate(288)"/></g><circle r="4" fill="#c59a53"/>
-  </g>
-  <g transform="translate(155 84) scale(.76)">
-    <g fill="url(#blush)"><ellipse cy="-10" rx="9" ry="14"/><ellipse cy="-10" rx="9" ry="14" transform="rotate(72)"/><ellipse cy="-10" rx="9" ry="14" transform="rotate(144)"/><ellipse cy="-10" rx="9" ry="14" transform="rotate(216)"/><ellipse cy="-10" rx="9" ry="14" transform="rotate(288)"/></g><circle r="4" fill="#c59a53"/>
-  </g>
-  <path d="M84 108L156 108L132 157Q120 164 108 157Z" fill="url(#wrap)" stroke="#b58a4d" stroke-width="1.2"/>
-  <path d="M84 108Q119 124 156 108M108 119Q120 127 132 119" fill="none" stroke="#fff4df" stroke-width="2"/>
-  <path d="M119 127Q91 137 104 148Q119 144 120 132Q121 145 137 148Q149 136 121 127" fill="#b77d65" stroke="#f7e8cc" stroke-width="1"/>
-  <path d="M119 128Q105 119 99 126Q103 136 119 132Q135 137 141 126Q133 119 119 128Z" fill="#d7b36f"/>
-</svg>
-</div>
-<p class="intro" data-my="ကျွန်ုပ်တို့နှစ်ဦး၏ ဘဝခရီးလမ်းသစ် စတင်မည့် မင်္ဂလာအချိန်အခါသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။" data-en="Together with our families, we warmly invite you to celebrate the beginning of our new journey.">ကျွန်ုပ်တို့နှစ်ဦး၏ ဘဝခရီးလမ်းသစ် စတင်မည့် မင်္ဂလာအချိန်အခါသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။</p>
-<div class="date">3 MARCH 2027</div>
-<div class="time" data-my="မနက် ၈:၀၀ နာရီ" data-en="8:00 AM">မနက် ၈:၀၀ နာရီ</div>
-<a class="btn" href="#details" data-my="အခမ်းအနားအသေးစိတ်" data-en="EVENT DETAILS">အခမ်းအနားအသေးစိတ်</a>
-</div>
-</div>
-</header>
-<section id="countSection">
-<div class="orn">✧</div>
-<h2 class="section-title" data-my="မင်္ဂလာနေ့ရက်အထိ" data-en="COUNTING DOWN">မင်္ဂလာနေ့ရက်အထိ</h2>
-<p class="sub" data-my="အတူတကွ ဆုံတွေ့ရမည့်နေ့ကို စောင့်မျှော်နေပါသည်" data-en="We look forward to celebrating with you">အတူတကွ ဆုံတွေ့ရမည့်နေ့ကို စောင့်မျှော်နေပါသည်</p>
-<div class="countdown">
-<div class="unit"><b id="days">---</b><small>DAYS</small></div>
-<div class="unit"><b id="hours">--</b><small>HOURS</small></div>
-<div class="unit"><b id="minutes">--</b><small>MINUTES</small></div>
-<div class="unit"><b id="seconds">--</b><small>SECONDS</small></div>
-</div>
-</section>
-<div class="quote"><div class="orn">♡</div><p data-my="“နှလုံးသားနှစ်ခု၊ ဘဝတစ်ခု၊ အမှတ်တရများစွာ…”" data-en="“Two hearts, one life, a lifetime of memories…”">“နှလုံးသားနှစ်ခု၊ ဘဝတစ်ခု၊ အမှတ်တရများစွာ…”</p></div>
-<section id="details">
-<div class="details-flower details-flower-left" aria-hidden="true"><svg viewBox="0 0 150 180" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="dfp"><stop stop-color="#fff7ee"/><stop offset=".72" stop-color="#e9a9a6"/><stop offset="1" stop-color="#bd7374"/></radialGradient><radialGradient id="dfc"><stop stop-color="#fffdf4"/><stop offset=".75" stop-color="#f1dfc4"/><stop offset="1" stop-color="#c8a675"/></radialGradient><linearGradient id="dfl" x2="1" y2="1"><stop stop-color="#9ba47a"/><stop offset="1" stop-color="#435d45"/></linearGradient></defs><g fill="none" stroke="#61764f" stroke-width="3"><path d="M8 170Q44 112 65 64M32 151Q84 119 125 46M13 123Q49 96 88 15"/></g><g fill="url(#dfl)"><path d="M43 135Q8 129 7 102Q38 102 43 135Z"/><path d="M66 111Q31 87 43 64Q70 77 66 111Z"/><path d="M89 91Q111 54 137 65Q124 91 89 91Z"/><path d="M107 70Q107 35 132 24Q142 54 107 70Z"/></g><g transform="translate(65 63)"><g fill="url(#dfp)"><ellipse cy="-13" rx="11" ry="19"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(60)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(120)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(180)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(240)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(300)"/></g><circle r="7" fill="#d6b16c"/></g><g transform="translate(124 45) scale(.7)"><g fill="url(#dfc)"><ellipse cy="-13" rx="11" ry="19"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(60)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(120)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(180)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(240)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(300)"/></g><circle r="7" fill="#d6b16c"/></g></svg></div><div class="details-flower details-flower-right" aria-hidden="true"><svg viewBox="0 0 150 180" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="dfrp"><stop stop-color="#fff7ee"/><stop offset=".72" stop-color="#e9a9a6"/><stop offset="1" stop-color="#bd7374"/></radialGradient><radialGradient id="dfrc"><stop stop-color="#fffdf4"/><stop offset=".75" stop-color="#f1dfc4"/><stop offset="1" stop-color="#c8a675"/></radialGradient><linearGradient id="dfrl" x2="1" y2="1"><stop stop-color="#9ba47a"/><stop offset="1" stop-color="#435d45"/></linearGradient></defs><g fill="none" stroke="#61764f" stroke-width="3"><path d="M8 170Q44 112 65 64M32 151Q84 119 125 46M13 123Q49 96 88 15"/></g><g fill="url(#dfrl)"><path d="M43 135Q8 129 7 102Q38 102 43 135Z"/><path d="M66 111Q31 87 43 64Q70 77 66 111Z"/><path d="M89 91Q111 54 137 65Q124 91 89 91Z"/><path d="M107 70Q107 35 132 24Q142 54 107 70Z"/></g><g transform="translate(65 63)"><g fill="url(#dfrp)"><ellipse cy="-13" rx="11" ry="19"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(60)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(120)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(180)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(240)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(300)"/></g><circle r="7" fill="#d6b16c"/></g><g transform="translate(124 45) scale(.7)"><g fill="url(#dfrc)"><ellipse cy="-13" rx="11" ry="19"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(60)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(120)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(180)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(240)"/><ellipse cy="-13" rx="11" ry="19" transform="rotate(300)"/></g><circle r="7" fill="#d6b16c"/></g></svg></div>
-<div class="orn">✧</div>
-<h2 class="section-title" data-my="အခမ်းအနားအသေးစိတ်" data-en="THE CELEBRATION">အခမ်းအနားအသေးစိတ်</h2>
-<div class="cards">
-<div class="card"><div class="symbol">♡</div><h3 data-my="နေ့ရက်" data-en="DATE">နေ့ရက်</h3><p>3 March 2027</p></div>
-<div class="card"><div class="symbol">◷</div><h3 data-my="အချိန်" data-en="TIME">အချိန်</h3><p data-my="မနက် ၈:၀၀ နာရီ" data-en="8:00 AM">မနက် ၈:၀၀ နာရီ</p></div>
-<div class="card"><div class="symbol">⌖</div><h3 data-my="ကျင်းပမည့်နေရာ" data-en="VENUE">ကျင်းပမည့်နေရာ</h3><p>ဟုတ်ဝမ်ခမ်းမ</p></div>
-<div class="card"><div class="symbol">✧</div><h3 data-my="ဝတ်စားဆင်ယင်မှု" data-en="DRESS CODE">ဝတ်စားဆင်ယင်မှု</h3><p>Traditional / Elegant</p></div>
-</div>
-<a class="btn outline" href="https://www.google.com/maps/search/?api=1&amp;query=ဟုတ်ဝမ်ခမ်းမ" target="_blank" rel="noopener" data-my="Google Maps တွင်ရှာရန်" data-en="FIND ON GOOGLE MAPS">Google Maps တွင်ရှာရန်</a>
-</section>
-
-<div class="showcase-envelope" aria-label="Decorative wedding invitation envelope">
-  <div class="showcase-envelope-flap"></div>
-  <div class="showcase-envelope-seal">♥</div>
-</div>
-<section class="extra-section" id="gallery">
-  <div class="orn">✧</div><h2 class="section-title" data-my="တို့နှစ်ဦး၏ အမှတ်တရများ" data-en="OUR MOMENTS">တို့နှစ်ဦး၏ အမှတ်တရများ</h2>
-  <p class="sub" data-my="အတူဖြတ်သန်းခဲ့သော အမှတ်တရလေးများ" data-en="A few memories from our journey together">အတူဖြတ်သန်းခဲ့သော အမှတ်တရလေးများ</p>
-  <div class="gallery-grid">
-    <div class="photo-slot"><span>Couple Photo 01<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
-    <div class="photo-slot"><span>Couple Photo 02<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
-    <div class="photo-slot"><span>Couple Photo 03<br>ဓာတ်ပုံ ထည့်ရန်</span></div>
-  </div>
-</section>
-<section class="extra-section" id="timeline">
-  <div class="orn">✧</div><h2 class="section-title" data-my="မင်္ဂလာအခမ်းအနား အစီအစဉ်" data-en="WEDDING TIMELINE">မင်္ဂလာအခမ်းအနား အစီအစဉ်</h2>
-  <div class="timeline">
-    <div class="timeline-item"><b>8:00 AM</b><p data-my="မင်္ဂလာအခမ်းအနား စတင်ချိန်" data-en="Wedding celebration begins">မင်္ဂလာအခမ်းအနား စတင်ချိန်</p></div>
-    <div class="timeline-item"><b>More moments to come</b><p data-my="ကျန်အစီအစဉ်များကို မကြာမီ ထပ်မံဖော်ပြပေးပါမည်။" data-en="Further event details will be shared soon.">ကျန်အစီအစဉ်များကို မကြာမီ ထပ်မံဖော်ပြပေးပါမည်။</p></div>
-  </div>
-</section>
-<section class="extra-section">
-  <div class="orn">✧</div><h2 class="section-title" data-my="မင်္ဂလာနေ့ကို ပြက္ခဒိန်တွင် သိမ်းဆည်းရန်" data-en="SAVE THE DATE">မင်္ဂလာနေ့ကို ပြက္ခဒိန်တွင် သိမ်းဆည်းရန်</h2>
-  <p class="sub">3 March 2027 · 8:00 AM · ဟုတ်ဝမ်ခမ်းမ</p>
-  <button class="calendar-btn" id="calendarBtn" type="button">＋ Add to Calendar</button>
-</section>
-<div class="petals-layer" id="petalsLayer" aria-hidden="true"></div>
-
-<footer><div class="orn">♡</div><div data-my="ချစ်ခြင်းမေတ္တာများစွာဖြင့်" data-en="WITH LOVE">ချစ်ခြင်းမေတ္တာများစွာဖြင့်</div><strong>သတို့သား &amp; သတို့သမီး</strong><div>© 2027</div></footer>
+<main class="site">
+  <div class="floral-top"></div>
+  <header class="top-rule">
+    <div class="heart">♡</div>
+    <h2 data-my="မင်္ဂလာဧည့်ခံ ဖိတ်ကြားလွှာ" data-en="Wedding Invitation">မင်္ဂလာဧည့်ခံ ဖိတ်ကြားလွှာ</h2>
+    <div class="ornament">❧ ❦ ❧</div>
+  </header>
+  <section class="hero">
+    <div class="hero-kicker" data-my="ချစ်ခြင်းမေတ္တာဖြင့် ဖိတ်ကြားအပ်ပါသည်" data-en="Together with our families">ချစ်ခြင်းမေတ္တာဖြင့် ဖိတ်ကြားအပ်ပါသည်</div>
+    <h1><span>ခန့်ထက်အောင်</span><br><span class="and">&</span><br><span>အင်ကြင်းမေသူ</span></h1>
+    <p class="hero-sub" data-my="တို့နှစ်ဦး၏ မင်္ဂလာဧည့်ခံပွဲသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။" data-en="Joyfully invite you to celebrate the beginning of our new chapter.">တို့နှစ်ဦး၏ မင်္ဂလာဧည့်ခံပွဲသို့ ကြွရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။</p>
+    <img class="hero-flower" src="https://images.unsplash.com/photo-1774720437773-d910b4512a9e?auto=format&fit=crop&fm=jpg&q=85&w=1000" alt="ပန်းရောင်နှင့် အဖြူရောင် နှင်းဆီပန်းစည်း">
+    <div class="date-panel">
+      <div class="date">3 MARCH 2027</div>
+      <div class="time" data-my="မနက် ၈:၀၀ နာရီ" data-en="8:00 AM">မနက် ၈:၀၀ နာရီ</div>
+    </div>
+  </section>
+  <section class="countdown fade" id="countSection">
+    <h2 class="section-title" data-my="မင်္ဂလာနေ့အထိ" data-en="Counting Down To Our Day">မင်္ဂလာနေ့အထိ</h2>
+    <p class="section-sub" data-my="အတူတကွ ဆုံတွေ့ရမည့် နေ့ရက်လေး" data-en="The day we celebrate together">အတူတကွ ဆုံတွေ့ရမည့် နေ့ရက်လေး</p>
+    <div class="count-grid">
+      <div class="count"><b id="days">0</b><span data-my="ရက်" data-en="DAYS">ရက်</span></div>
+      <div class="count"><b id="hours">0</b><span data-my="နာရီ" data-en="HOURS">နာရီ</span></div>
+      <div class="count"><b id="minutes">0</b><span data-my="မိနစ်" data-en="MINUTES">မိနစ်</span></div>
+      <div class="count"><b id="seconds">0</b><span data-my="စက္ကန့်" data-en="SECONDS">စက္ကန့်</span></div>
+    </div>
+  </section>
+  <section class="content fade">
+    <div class="divider-orn">❦</div>
+    <h2 class="section-title" data-my="မင်္ဂလာအခမ်းအနား အသေးစိတ်" data-en="Event Details">မင်္ဂလာအခမ်းအနား အသေးစိတ်</h2>
+    <p class="section-sub" data-my="မိတ်ဆွေများအားလုံးကို နွေးထွေးစွာ ကြိုဆိုလျက်ရှိပါသည်" data-en="We warmly welcome you to join us">မိတ်ဆွေများအားလုံးကို နွေးထွေးစွာ ကြိုဆိုလျက်ရှိပါသည်</p>
+    <div class="detail-card">
+      <div class="detail-row"><div class="detail-icon">♧</div><small data-my="နေ့ရက်" data-en="DATE">နေ့ရက်</small><strong>3 March 2027</strong></div>
+      <div class="detail-row"><div class="detail-icon">◷</div><small data-my="အချိန်" data-en="TIME">အချိန်</small><strong data-my="မနက် ၈:၀၀ နာရီ" data-en="8:00 AM">မနက် ၈:၀၀ နာရီ</strong></div>
+      <div class="detail-row"><div class="detail-icon">⌖</div><small data-my="ကျင်းပမည့်နေရာ" data-en="VENUE">ကျင်းပမည့်နေရာ</small><strong>ဟုတ်ဝမ်ခမ်းမ</strong></div>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=ဟုတ်ဝမ်ခမ်းမ" target="_blank" rel="noopener" data-my="Google Maps တွင်ကြည့်ရန်" data-en="VIEW ON GOOGLE MAPS">Google Maps တွင်ကြည့်ရန်</a>
+    </div>
+  </section>
+  <section class="content fade">
+    <div class="divider-orn">❦</div>
+    <h2 class="section-title" data-my="ပန်းရနံ့လေးများ" data-en="A Little Floral Gallery">ပန်းရနံ့လေးများ</h2>
+    <p class="section-sub" data-my="မင်္ဂလာနေ့အတွက် ပန်းအလှဆင်မှုများ" data-en="Flowers for our special day">မင်္ဂလာနေ့အတွက် ပန်းအလှဆင်မှုများ</p>
+    <div class="gallery">
+      <figure><img src="https://images.unsplash.com/photo-1604531826103-7c626b90a5f4?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" alt="ပန်းရောင်နှင့် အဖြူရောင် နှင်းဆီပန်းများ"><figcaption data-my="နှင်းဆီပန်းစည်း" data-en="Rose Bouquet">နှင်းဆီပန်းစည်း</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1774720437773-d910b4512a9e?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=85&amp;w=900" alt="ပန်းစည်းအလှ"><figcaption data-my="ပန်းအလှဆင်မှု" data-en="Floral Details">ပန်းအလှဆင်မှု</figcaption></figure>
+    </div>
+  </section>
+  <section class="content fade">
+    <div class="divider-orn">❦</div>
+    <h2 class="section-title" data-my="မင်္ဂလာအစီအစဉ်" data-en="Wedding Timeline">မင်္ဂလာအစီအစဉ်</h2>
+    <p class="section-sub" data-my="မင်္ဂလာနေ့၏ အစီအစဉ်များ" data-en="Our celebration schedule">မင်္ဂလာနေ့၏ အစီအစဉ်များ</p>
+    <div class="timeline">
+      <div class="timeline-item"><b>8:00 AM</b><p data-my="မင်္ဂလာဧည့်ခံပွဲ စတင်ခြင်း" data-en="Wedding celebration begins">မင်္ဂလာဧည့်ခံပွဲ စတင်ခြင်း</p></div>
+      <div class="timeline-item"><b>Welcome</b><p data-my="ဧည့်သည်တော်များအား ကြိုဆိုခြင်း" data-en="Welcoming our guests">ဧည့်သည်တော်များအား ကြိုဆိုခြင်း</p></div>
+      <div class="timeline-item"><b>11:00 AM</b><p data-my="မင်္ဂလာအခမ်းအနား ပြီးဆုံးခြင်း" data-en="Celebration concludes">မင်္ဂလာအခမ်းအနား ပြီးဆုံးခြင်း</p></div>
+    </div>
+    <div style="text-align:center"><button class="calendar-btn" id="calendarBtn" type="button" data-my="ပြက္ခဒိန်ထဲသို့ ထည့်ရန်" data-en="ADD TO CALENDAR">ပြက္ခဒိန်ထဲသို့ ထည့်ရန်</button></div>
+  </section>
+  <section class="closing">
+    <div class="ornament">❧ ❦ ❧</div>
+    <h2 data-my="ကြွရောက်ချီးမြှင့်ပေးပါရန်" data-en="We Would Be Honored By Your Presence">ကြွရောက်ချီးမြှင့်ပေးပါရန်</h2>
+    <p data-my="မိတ်ဆွေတို့၏ မင်္ဂလာဆုမွန်ကောင်းများနှင့်အတူ" data-en="With your love and blessings">မိတ်ဆွေတို့၏ မင်္ဂလာဆုမွန်ကောင်းများနှင့်အတူ</p>
+    <div class="names">ခန့်ထက်အောင် &nbsp; ♡ &nbsp; အင်ကြင်းမေသူ</div>
+    <p>3 MARCH 2027 · 8:00 AM · ဟုတ်ဝမ်ခမ်းမ</p>
+  </section>
+  <footer class="footer">Made with love · 2027</footer>
 </main>
 <script>
 (function(){
-  "use strict";
-  var weddingDate = new Date("2027-03-03T08:00:00+06:30").getTime();
-  var gate = document.getElementById("inviteGate");
-  var envelope = document.getElementById("envelope");
-  var weddingAudio=new Audio("wedding-music1.mp3");
-  weddingAudio.loop=true;
-  weddingAudio.preload="auto";
-  function startWeddingMusic(){
-    weddingAudio.play().catch(function(){
-      // Playback may be blocked by the browser; OPEN HERE is the user gesture.
-    });
-  }
-  var invitationOpened = false;
-  function openWeddingInvitation(event){
-    if(event){event.preventDefault();event.stopPropagation();}
-    if(invitationOpened) return;
-    invitationOpened = true;
-    if(envelope) envelope.classList.add("open");
-    startWeddingMusic();
-    window.setTimeout(function(){
-      if(gate) gate.classList.add("is-open");
-      document.body.classList.remove("gate-active");
-    },900);
-  }
-  var openButton = document.getElementById("openInvitation");
-  if(openButton) openButton.addEventListener("click",openWeddingInvitation);
-  if(envelope) envelope.addEventListener("click",openWeddingInvitation);
-  var ids = ["days","hours","minutes","seconds"];
-  function updateCountdown(){
-    var remaining = weddingDate - Date.now();
-    if (remaining <= 0) {
-      document.getElementById("countSection").style.display = "none";
-      return;
-    }
-    var values = [
-      Math.floor(remaining / 86400000),
-      Math.floor((remaining % 86400000) / 3600000),
-      Math.floor((remaining % 3600000) / 60000),
-      Math.floor((remaining % 60000) / 1000)
-    ];
-    ids.forEach(function(id,index){
-      document.getElementById(id).textContent = String(values[index]).padStart(2,"0");
-    });
-  }
-  updateCountdown();
-  window.setInterval(updateCountdown,1000);
-
-  document.getElementById("calendarBtn").addEventListener("click",function(){
-    var ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Khant and Enn Gyin//Wedding//EN","BEGIN:VEVENT","UID:khant-enngyin-wedding-20270303@example.com","DTSTAMP:20261201T000000Z","DTSTART:20270303T013000Z,"SUMMARY:Khant & Enn Gyin Wedding","LOCATION:ဟုတ်ဝမ်ခမ်းမ","END:VEVENT","END:VCALENDAR"].join(String.fromCharCode(13,10));
-    var blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Khant-Enn-Gyin-Wedding.ics";a.click();URL.revokeObjectURL(url);
-  });
-  var petals=document.getElementById("petalsLayer");
-  if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-    window.setInterval(function(){
-      var p=document.createElement("span");p.className="heart";p.textContent=Math.random()>.5?"♥":"♡";
-      p.style.left=Math.random()*100+"%";p.style.setProperty("--drift",(Math.random()*160-80)+"px");p.style.animationDuration=(8+Math.random()*7)+"s";p.style.fontSize=(10+Math.random()*10)+"px";
-      petals.appendChild(p);window.setTimeout(function(){p.remove();},16000);
-    },1300);
-  }
-
-
+  const weddingDate=new Date("2027-03-03T08:00:00+06:30").getTime();
+  const screen=document.getElementById("envelopeScreen"),envelope=document.getElementById("envelope"),openBtn=document.getElementById("openBtn");
+  const music=new Audio("wedding-music1.mp3");music.loop=true;music.preload="auto";
+  let opened=false;
+  function openInvitation(e){if(e){e.preventDefault();e.stopPropagation()}if(opened)return;opened=true;envelope.classList.add("open");music.play().catch(()=>{});setTimeout(()=>{screen.classList.add("hide");document.body.classList.remove("locked")},950)}
+  openBtn.addEventListener("click",openInvitation);envelope.addEventListener("click",openInvitation);
+  const ids=["days","hours","minutes","seconds"];
+  function updateCountdown(){let left=weddingDate-Date.now();if(left<=0){document.getElementById("countSection").style.display="none";return}const values=[Math.floor(left/86400000),Math.floor(left/3600000)%24,Math.floor(left/60000)%60,Math.floor(left/1000)%60];ids.forEach((id,i)=>document.getElementById(id).textContent=values[i])}
+  updateCountdown();setInterval(updateCountdown,1000);
+  let language="my";document.getElementById("langBtn").addEventListener("click",()=>{language=language==="my"?"en":"my";document.documentElement.lang=language;document.querySelectorAll("[data-my]").forEach(el=>{const val=el.getAttribute("data-"+language);if(val!==null)el.textContent=val});document.getElementById("langBtn").textContent=language==="my"?"EN":"မြန်မာ"});
+  document.getElementById("calendarBtn").addEventListener("click",()=>{const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Khant and Enn Gyin//Wedding//EN","BEGIN:VEVENT","UID:khant-enngyin-wedding-20270303@example.com","DTSTAMP:20261204T000000Z","DTSTART:20270303T013000Z","DTEND:20270303T043000Z","SUMMARY:Khant & Enn Gyin Wedding","LOCATION:ဟုတ်ဝမ်ခမ်းမ","END:VEVENT","END:VCALENDAR"].join("\r\n");const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Khant-Enn-Gyin-Wedding.ics";a.click();URL.revokeObjectURL(url)});
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll(".fade").forEach(el=>observer.observe(el));
 })();
 </script>
 </body>
