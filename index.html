@@ -26,7 +26,7 @@
       <button class="env-seal" id="openBtn" type="button" aria-label="Open invitation">♡</button>
     </div>
     <div class="open-label">OPEN HERE</div>
-    <div class="music-note">ဖိတ်စာဖွင့်လိုက်သည်နှင့် နောက်ခံတေးဂီတ စတင်ပါမည်</div>
+    
   </div>
 </div>
 <main class="site">
@@ -83,7 +83,7 @@
     <div class="timeline">
       <div class="timeline-item"><b>8:00 AM</b><p data-my="မင်္ဂလာဧည့်ခံပွဲ စတင်ခြင်း" data-en="Wedding celebration begins">မင်္ဂလာဧည့်ခံပွဲ စတင်ခြင်း</p></div>
       <div class="timeline-item"><b>Welcome</b><p data-my="ဧည့်သည်တော်များအား ကြိုဆိုခြင်း" data-en="Welcoming our guests">ဧည့်သည်တော်များအား ကြိုဆိုခြင်း</p></div>
-      <div class="timeline-item"><b>11:00 AM</b><p data-my="မင်္ဂလာအခမ်းအနား ပြီးဆုံးခြင်း" data-en="Celebration concludes">မင်္ဂလာအခမ်းအနား ပြီးဆုံးခြင်း</p></div>
+      
     </div>
     <div style="text-align:center"><button class="calendar-btn" id="calendarBtn" type="button" data-my="ပြက္ခဒိန်ထဲသို့ ထည့်ရန်" data-en="ADD TO CALENDAR">ပြက္ခဒိန်ထဲသို့ ထည့်ရန်</button></div>
   </section>
@@ -108,7 +108,7 @@
   function updateCountdown(){let left=weddingDate-Date.now();if(left<=0){document.getElementById("countSection").style.display="none";return}const values=[Math.floor(left/86400000),Math.floor(left/3600000)%24,Math.floor(left/60000)%60,Math.floor(left/1000)%60];ids.forEach((id,i)=>document.getElementById(id).textContent=values[i])}
   updateCountdown();setInterval(updateCountdown,1000);
   let language="my";document.getElementById("langBtn").addEventListener("click",()=>{language=language==="my"?"en":"my";document.documentElement.lang=language;document.querySelectorAll("[data-my]").forEach(el=>{const val=el.getAttribute("data-"+language);if(val!==null)el.textContent=val});document.getElementById("langBtn").textContent=language==="my"?"EN":"မြန်မာ"});
-  document.getElementById("calendarBtn").addEventListener("click",()=>{const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Khant and Enn Gyin//Wedding//EN","BEGIN:VEVENT","UID:khant-enngyin-wedding-20270303@example.com","DTSTAMP:20261204T000000Z","DTSTART:20270303T013000Z","DTEND:20270303T043000Z","SUMMARY:Khant & Enn Gyin Wedding","LOCATION:ဟုတ်ဝမ်ခမ်းမ","END:VEVENT","END:VCALENDAR"].join("\r\n");const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Khant-Enn-Gyin-Wedding.ics";a.click();URL.revokeObjectURL(url)});
+  document.getElementById("calendarBtn").addEventListener("click",()=>{const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Khant and Enn Gyin//Wedding//EN","BEGIN:VEVENT","UID:khant-enngyin-wedding-20270303@example.com","DTSTAMP:20261204T000000Z","DTSTART:20270303T013000Z","SUMMARY:Khant & Enn Gyin Wedding","LOCATION:ဟုတ်ဝမ်ခမ်းမ","END:VEVENT","END:VCALENDAR"].join("\r\n");const blob=new Blob([ics],{type:"text/calendar;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="Khant-Enn-Gyin-Wedding.ics";a.click();URL.revokeObjectURL(url)});
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll(".fade").forEach(el=>observer.observe(el));
 })();
 </script>
