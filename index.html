@@ -82,7 +82,7 @@ footer{text-align:center;border-top:1px solid var(--line);padding:28px 10px;colo
 .envelope-names span{font:italic 18px "Playfair Display",serif;color:#b18d57}
 .envelope-ornament{position:absolute;z-index:2;bottom:8px;left:0;right:0;text-align:center;color:#b18d57;font-size:17px}
 .envelope-flap{position:absolute;z-index:4;left:0;right:0;top:18px;height:58%;background:linear-gradient(180deg,#fff6e4,#e6d0a8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top center;backface-visibility:hidden;transition:transform .85s cubic-bezier(.2,.72,.25,1)}
-.envelope-seal{position:absolute;z-index:6;left:50%;top:59%;transform:translate(-50%,-50%);width:76px;height:76px;border:2px solid #e6d0a7;border-radius:50%;background:radial-gradient(circle at 35% 28%,#d9bd89,#a47d48 72%);color:#fffaf0;font:9px "Playfair Display",serif;letter-spacing:.09em;box-shadow:0 3px 9px #70512d55,inset 0 0 0 3px #b28e59;cursor:pointer;padding:0 5px}
+.envelope-seal{position:absolute;z-index:10;pointer-events:auto;touch-action:manipulation;left:50%;top:59%;transform:translate(-50%,-50%);width:76px;height:76px;border:2px solid #e6d0a7;border-radius:50%;background:radial-gradient(circle at 35% 28%,#d9bd89,#a47d48 72%);color:#fffaf0;font:9px "Playfair Display",serif;letter-spacing:.09em;box-shadow:0 3px 9px #70512d55,inset 0 0 0 3px #b28e59;cursor:pointer;padding:0 5px}
 .envelope-seal:after{content:"";position:absolute;inset:7px;border:1px solid #f1dfbd;border-radius:50%;pointer-events:none}
 .envelope-wrap.open .envelope-flap{transform:rotateX(180deg);z-index:1}
 .envelope-wrap.open .envelope-letter{transform:translateY(-75px);z-index:5}
@@ -479,14 +479,21 @@ footer strong{color:#fff0c9}
       // Playback may be blocked by the browser; OPEN HERE is the user gesture.
     });
   }
-  document.getElementById("openInvitation").addEventListener("click",function(){
-    envelope.classList.add("open");
+  var invitationOpened = false;
+  function openWeddingInvitation(event){
+    if(event){event.preventDefault();event.stopPropagation();}
+    if(invitationOpened) return;
+    invitationOpened = true;
+    if(envelope) envelope.classList.add("open");
     startWeddingMusic();
     window.setTimeout(function(){
-      gate.classList.add("is-open");
+      if(gate) gate.classList.add("is-open");
       document.body.classList.remove("gate-active");
-    },650);
-  });
+    },900);
+  }
+  var openButton = document.getElementById("openInvitation");
+  if(openButton) openButton.addEventListener("click",openWeddingInvitation);
+  if(envelope) envelope.addEventListener("click",openWeddingInvitation);
   var ids = ["days","hours","minutes","seconds"];
   function updateCountdown(){
     var remaining = weddingDate - Date.now();
